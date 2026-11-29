@@ -1,6 +1,6 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-11-28 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-11-29 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
@@ -68,9 +68,9 @@ Scanned **2609** NSE EQ symbols over **25** trading days; **61** are ≥ Rs 5000
 | 56 | Hyundai Motor India Ltd | HYUNDAI | 162996 | **1.56×** | 1,324,569 | 846,966 | -9.4% | 42.53% | 278.348 |
 | 57 | Fertilizers & Chemicals Travancore Ltd | FACT | 51022 | **1.54×** | 692,605 | 448,652 | 4.1% | 17.63% | 54.6137 |
 | 58 | PTC Industries Ltd | PTCIL | 40363 | **1.53×** | 24,845 | 16,243 | 5.6% | 46.44% | 61.0014 |
-| 59 | Hindalco Industries Ltd | HINDALCO | 207419 | **1.5×** | 10,684,931 | 7,144,049 | -0.7% | 61.38% | 969.319 |
-| 60 | Rubicon Research Ltd | RUBICON | 30944 | **1.5×** | 284,600 | 189,666 | 8.8% | 50.04% | 50.2676 |
-| 61 | Hindustan Unilever Ltd | HINDUNILVR | 497455 | **1.5×** | 2,543,988 | 1,692,113 | 3.2% | 67.84% | 535.811 |
+| 59 | Hindustan Unilever Ltd | HINDUNILVR | 497455 | **1.5×** | 2,543,988 | 1,692,113 | 3.2% | 67.84% | 535.811 |
+| 60 | Hindalco Industries Ltd | HINDALCO | 207419 | **1.5×** | 10,684,931 | 7,144,049 | -0.7% | 61.38% | 969.319 |
+| 61 | Rubicon Research Ltd | RUBICON | 30944 | **1.5×** | 284,600 | 189,666 | 8.8% | 50.04% | 50.2676 |
 
 ## Sources
 
@@ -132,8 +132,8 @@ Scanned **2609** NSE EQ symbols over **25** trading days; **61** are ≥ Rs 5000
 - [HYUNDAI](https://www.screener.in/company/HYUNDAI/consolidated/)
 - [FACT](https://www.screener.in/company/FACT/consolidated/)
 - [PTCIL](https://www.screener.in/company/PTCIL/consolidated/)
+- [HINDUNILVR](https://www.screener.in/company/HINDUNILVR/consolidated/)
 - [HINDALCO](https://www.screener.in/company/HINDALCO/consolidated/)
 - [RUBICON](https://www.screener.in/company/RUBICON/consolidated/)
-- [HINDUNILVR](https://www.screener.in/company/HINDUNILVR/consolidated/)
 
 *Volume surge = mean(last 5d volume) ÷ mean(prior 20d volume), NSE EQ series. Liquidity floor: avg turnover ≥ Rs 20 cr/day. Not investment advice.*
