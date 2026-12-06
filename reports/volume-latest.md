@@ -1,6 +1,6 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-12-05 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-12-06 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
@@ -60,8 +60,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 | 48 | Indo Count Industries Ltd | ICIL | 13497 | **2.36×** | 2,825,044 | 1,199,201 | 15.2% | 39.35% | 183.341 |
 | 49 | Triveni Engineering and Industries Ltd | TRIVENI | 5858 | **2.33×** | 1,992,528 | 853,762 | 11.6% | 37.18% | 49.5958 |
 | 50 | Urban Company Ltd | URBANCO | 33610 | **2.27×** | 24,042,673 | 10,576,448 | 12.9% | 29.66% | 457.452 |
-| 51 | Swan Corp Ltd | SWANCORP | 7514 | **2.23×** | 1,911,349 | 856,155 | 5.3% | 13.06% | 45.2565 |
-| 52 | Balrampur Chini Mills Ltd | BALRAMCHIN | 14756 | **2.23×** | 2,657,600 | 1,191,263 | 3.2% | 10.96% | 187.331 |
+| 51 | Balrampur Chini Mills Ltd | BALRAMCHIN | 14756 | **2.23×** | 2,657,600 | 1,191,263 | 3.2% | 10.96% | 187.331 |
+| 52 | Swan Corp Ltd | SWANCORP | 7514 | **2.23×** | 1,911,349 | 856,155 | 5.3% | 13.06% | 45.2565 |
 | 53 | Balaji Amines Ltd | BALAMINES | 6172 | **2.21×** | 378,737 | 171,321 | 6.3% | 36.51% | 73.4303 |
 | 54 | Tech Mahindra Ltd | TECHM | 179244 | **2.19×** | 4,823,575 | 2,201,212 | -49.6% | 38.11% | 441.47 |
 | 55 | Adani Energy Solutions Ltd | ADANIENSOL | 165466 | **2.17×** | 3,684,386 | 1,694,530 | 1.2% | 34.59% | 491.187 |
@@ -69,8 +69,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 | 57 | Dr Reddys Laboratories Ltd | DRREDDY | 115569 | **2.05×** | 2,859,903 | 1,395,079 | 0.1% | 50.09% | 394.588 |
 | 58 | India Cements Ltd | INDIACEM | 9379 | **2.04×** | 1,016,098 | 497,084 | -3.3% | 60.11% | 31.6053 |
 | 59 | Sundaram Finance Ltd | SUNDARMFIN | 46141 | **1.96×** | 119,001 | 60,618 | -0.5% | 45.5% | 50.4876 |
-| 60 | Force Motors Ltd | FORCEMOT | 30233 | **1.94×** | 166,056 | 85,465 | 13.7% | 32.82% | 367.061 |
-| 61 | Lenskart Solutions Ltd | LENSKART | 125263 | **1.94×** | 11,180,014 | 5,754,866 | 0.2% | 49.53% | 815.654 |
+| 60 | Lenskart Solutions Ltd | LENSKART | 125263 | **1.94×** | 11,180,014 | 5,754,866 | 0.2% | 49.53% | 815.654 |
+| 61 | Force Motors Ltd | FORCEMOT | 30233 | **1.94×** | 166,056 | 85,465 | 13.7% | 32.82% | 367.061 |
 | 62 | Paisalo Digital Ltd | PAISALO | 6804 | **1.92×** | 6,472,117 | 3,365,501 | 0.2% | 30.54% | 47.3245 |
 | 63 | Phoenix Mills Ltd | PHOENIXLTD | 80590 | **1.91×** | 1,089,108 | 569,834 | 1% | 62.51% | 248.176 |
 | 64 | Hindustan Aeronautics Ltd | HAL | 364616 | **1.91×** | 1,727,631 | 906,220 | 7.4% | 45.79% | 925.074 |
@@ -80,13 +80,13 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 | 68 | Metropolis Healthcare Ltd | METROPOLIS | 12873 | **1.81×** | 524,335 | 289,578 | 6.8% | 47.76% | 32.0238 |
 | 69 | Sobha Ltd | SOBHA | 14131 | **1.81×** | 326,652 | 180,079 | 2.7% | 32.13% | 44.0987 |
 | 70 | Aether Industries Ltd | AETHER | 24850 | **1.8×** | 497,157 | 276,674 | 6.3% | 47.32% | 93.4968 |
-| 71 | SPR Auto Technologies Ltd | SHRIPISTON | 19559 | **1.78×** | 80,697 | 45,413 | 3.7% | 55.98% | 34.3066 |
-| 72 | MRF Ltd | MRF | 54624 | **1.78×** | 8,183 | 4,587 | 0.6% | 47.23% | 108.008 |
+| 71 | MRF Ltd | MRF | 54624 | **1.78×** | 8,183 | 4,587 | 0.6% | 47.23% | 108.008 |
+| 72 | SPR Auto Technologies Ltd | SHRIPISTON | 19559 | **1.78×** | 80,697 | 45,413 | 3.7% | 55.98% | 34.3066 |
 | 73 | Cipla Ltd | CIPLA | 118760 | **1.78×** | 2,766,974 | 1,552,754 | 2.1% | 59.05% | 402.104 |
 | 74 | KEC International Ltd | KEC | 7553 | **1.77×** | 4,873,462 | 2,760,167 | -3% | 48.24% | 144.563 |
 | 75 | Five-Star Business Finance Ltd | FIVESTAR | 10947 | **1.76×** | 1,214,160 | 688,038 | -7.5% | 53.61% | 46.1787 |
-| 76 | Lupin Ltd | LUPIN | 95437 | **1.74×** | 1,366,222 | 783,338 | 3.5% | 50.94% | 288.857 |
-| 77 | Sudarshan Chemical Industries Ltd | SUDARSCHEM | 8829 | **1.74×** | 302,672 | 173,871 | 3.1% | 40.61% | 33.1314 |
+| 76 | Sudarshan Chemical Industries Ltd | SUDARSCHEM | 8829 | **1.74×** | 302,672 | 173,871 | 3.1% | 40.61% | 33.1314 |
+| 77 | Lupin Ltd | LUPIN | 95437 | **1.74×** | 1,366,222 | 783,338 | 3.5% | 50.94% | 288.857 |
 | 78 | Concord Biotech Ltd | CONCORDBIO | 11871 | **1.71×** | 545,026 | 319,423 | 3.3% | 48.58% | 30.8206 |
 | 79 | CRISIL Ltd | CRISIL | 28666 | **1.71×** | 65,870 | 38,547 | -0.2% | 63.05% | 25.9402 |
 | 80 | Zen Technologies Ltd | ZENTEC | 17466 | **1.7×** | 913,478 | 537,425 | 7.9% | 36.37% | 175.811 |
@@ -94,8 +94,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 | 82 | PTC Industries Ltd | PTCIL | 43796 | **1.67×** | 30,169 | 18,013 | 8.5% | 37.94% | 79.5891 |
 | 83 | AXISCADES Technologies Ltd | AXISCADES | 8127 | **1.67×** | 245,160 | 146,609 | 0% | 52.22% | 47.2459 |
 | 84 | Karamtara Engineering Ltd | KARAMTARA | 13027 | **1.66×** | 917,317 | 553,747 | 11% | 43.45% | 36.2901 |
-| 85 | Dr Lal Pathlabs Ltd | LALPATHLAB | 33419 | **1.63×** | 532,504 | 327,037 | 0.4% | 66.81% | 106.987 |
-| 86 | Precision Wires India Ltd | PRECWIRE | 7619 | **1.63×** | 675,024 | 413,920 | 5% | 22.24% | 27.4783 |
+| 85 | Precision Wires India Ltd | PRECWIRE | 7619 | **1.63×** | 675,024 | 413,920 | 5% | 22.24% | 27.4783 |
+| 86 | Dr Lal Pathlabs Ltd | LALPATHLAB | 33419 | **1.63×** | 532,504 | 327,037 | 0.4% | 66.81% | 106.987 |
 | 87 | Escorts Kubota Ltd | ESCORTS | 28833 | **1.63×** | 223,440 | 136,946 | 0% | 49% | 59.6492 |
 | 88 | Apar Industries Ltd | APARINDS | 65187 | **1.62×** | 244,395 | 150,767 | 9.9% | 29.77% | 366.061 |
 | 89 | APL Apollo Tubes Ltd | APLAPOLLO | 44084 | **1.61×** | 10,447,564 | 6,498,252 | 5.2% | 44.67% | 1671.8 |
@@ -105,16 +105,16 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 | 93 | Global Health Ltd | MEDANTA | 39366 | **1.58×** | 530,291 | 334,729 | -0.7% | 45.43% | 77.1026 |
 | 94 | Federal Bank Ltd | FEDERALBNK | 88029 | **1.58×** | 11,730,132 | 7,402,208 | -1.1% | 52.97% | 421.959 |
 | 95 | Britannia Industries Ltd | BRITANNIA | 117977 | **1.58×** | 545,435 | 345,001 | -3.3% | 51.13% | 270.706 |
-| 96 | Berger Paints India Ltd | BERGEPAINT | 55443 | **1.57×** | 603,833 | 383,789 | 1.9% | 73.71% | 28.7332 |
-| 97 | Vishal Mega Mart Ltd | VMM | 41625 | **1.57×** | 11,065,215 | 7,032,256 | -7.6% | 60.87% | 103.511 |
-| 98 | CCL Products (India) Ltd | CCL | 13104 | **1.57×** | 323,800 | 206,265 | 6.4% | 45.77% | 30.5616 |
+| 96 | CCL Products (India) Ltd | CCL | 13104 | **1.57×** | 323,800 | 206,265 | 6.4% | 45.77% | 30.5616 |
+| 97 | Berger Paints India Ltd | BERGEPAINT | 55443 | **1.57×** | 603,833 | 383,789 | 1.9% | 73.71% | 28.7332 |
+| 98 | Vishal Mega Mart Ltd | VMM | 41625 | **1.57×** | 11,065,215 | 7,032,256 | -7.6% | 60.87% | 103.511 |
 | 99 | NTPC Ltd | NTPC | 312233 | **1.56×** | 14,288,836 | 9,156,910 | 0.7% | 63.05% | 468.778 |
 | 100 | GAIL (India) Ltd | GAIL | 126426 | **1.55×** | 15,807,724 | 10,193,687 | 3.9% | 58.28% | 298.649 |
 | 101 | Vedanta Aluminium Metal Ltd | VAML | 157804 | **1.54×** | 9,413,988 | 6,124,514 | 9% | 41.87% | 365.385 |
 | 102 | Bharat Electronics Ltd | BEL | 307413 | **1.54×** | 15,969,734 | 10,393,218 | 2.2% | 48.96% | 668.531 |
 | 103 | Trent Ltd | TRENT | 178862 | **1.52×** | 1,297,821 | 852,266 | 2.5% | 48.01% | 437.973 |
-| 104 | Power Grid Corporation of India Ltd | POWERGRID | 243257 | **1.51×** | 16,756,695 | 11,124,570 | -2.5% | 58.6% | 454.991 |
-| 105 | EIH Ltd | EIHOTEL | 21966 | **1.51×** | 1,009,205 | 670,139 | 4% | 51.2% | 35.6923 |
+| 104 | EIH Ltd | EIHOTEL | 21966 | **1.51×** | 1,009,205 | 670,139 | 4% | 51.2% | 35.6923 |
+| 105 | Power Grid Corporation of India Ltd | POWERGRID | 243257 | **1.51×** | 16,756,695 | 11,124,570 | -2.5% | 58.6% | 454.991 |
 | 106 | Chalet Hotels Ltd | CHALET | 19421 | **1.5×** | 253,127 | 168,610 | 3.2% | 42.28% | 22.2733 |
 
 ## Sources
@@ -169,8 +169,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 - [ICIL](https://www.screener.in/company/ICIL/consolidated/)
 - [TRIVENI](https://www.screener.in/company/TRIVENI/consolidated/)
 - [URBANCO](https://www.screener.in/company/URBANCO/consolidated/)
-- [SWANCORP](https://www.screener.in/company/SWANCORP/consolidated/)
 - [BALRAMCHIN](https://www.screener.in/company/BALRAMCHIN/consolidated/)
+- [SWANCORP](https://www.screener.in/company/SWANCORP/consolidated/)
 - [BALAMINES](https://www.screener.in/company/BALAMINES/consolidated/)
 - [TECHM](https://www.screener.in/company/TECHM/consolidated/)
 - [ADANIENSOL](https://www.screener.in/company/ADANIENSOL/consolidated/)
@@ -178,8 +178,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 - [DRREDDY](https://www.screener.in/company/DRREDDY/consolidated/)
 - [INDIACEM](https://www.screener.in/company/INDIACEM/consolidated/)
 - [SUNDARMFIN](https://www.screener.in/company/SUNDARMFIN/consolidated/)
-- [FORCEMOT](https://www.screener.in/company/FORCEMOT/consolidated/)
 - [LENSKART](https://www.screener.in/company/LENSKART/consolidated/)
+- [FORCEMOT](https://www.screener.in/company/FORCEMOT/consolidated/)
 - [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
 - [PHOENIXLTD](https://www.screener.in/company/PHOENIXLTD/consolidated/)
 - [HAL](https://www.screener.in/company/HAL/consolidated/)
@@ -189,13 +189,13 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 - [METROPOLIS](https://www.screener.in/company/METROPOLIS/consolidated/)
 - [SOBHA](https://www.screener.in/company/SOBHA/consolidated/)
 - [AETHER](https://www.screener.in/company/AETHER/consolidated/)
-- [SHRIPISTON](https://www.screener.in/company/SHRIPISTON/consolidated/)
 - [MRF](https://www.screener.in/company/MRF/consolidated/)
+- [SHRIPISTON](https://www.screener.in/company/SHRIPISTON/consolidated/)
 - [CIPLA](https://www.screener.in/company/CIPLA/consolidated/)
 - [KEC](https://www.screener.in/company/KEC/consolidated/)
 - [FIVESTAR](https://www.screener.in/company/FIVESTAR/consolidated/)
-- [LUPIN](https://www.screener.in/company/LUPIN/consolidated/)
 - [SUDARSCHEM](https://www.screener.in/company/SUDARSCHEM/consolidated/)
+- [LUPIN](https://www.screener.in/company/LUPIN/consolidated/)
 - [CONCORDBIO](https://www.screener.in/company/CONCORDBIO/consolidated/)
 - [CRISIL](https://www.screener.in/company/CRISIL/consolidated/)
 - [ZENTEC](https://www.screener.in/company/ZENTEC/consolidated/)
@@ -203,8 +203,8 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 - [PTCIL](https://www.screener.in/company/PTCIL/consolidated/)
 - [AXISCADES](https://www.screener.in/company/AXISCADES/consolidated/)
 - [KARAMTARA](https://www.screener.in/company/KARAMTARA/consolidated/)
-- [LALPATHLAB](https://www.screener.in/company/LALPATHLAB/consolidated/)
 - [PRECWIRE](https://www.screener.in/company/PRECWIRE/consolidated/)
+- [LALPATHLAB](https://www.screener.in/company/LALPATHLAB/consolidated/)
 - [ESCORTS](https://www.screener.in/company/ESCORTS/consolidated/)
 - [APARINDS](https://www.screener.in/company/APARINDS/consolidated/)
 - [APLAPOLLO](https://www.screener.in/company/APLAPOLLO/consolidated/)
@@ -214,16 +214,16 @@ Scanned **2637** NSE EQ symbols over **25** trading days; **106** are ≥ Rs 500
 - [MEDANTA](https://www.screener.in/company/MEDANTA/consolidated/)
 - [FEDERALBNK](https://www.screener.in/company/FEDERALBNK/consolidated/)
 - [BRITANNIA](https://www.screener.in/company/BRITANNIA/consolidated/)
+- [CCL](https://www.screener.in/company/CCL/consolidated/)
 - [BERGEPAINT](https://www.screener.in/company/BERGEPAINT/consolidated/)
 - [VMM](https://www.screener.in/company/VMM/consolidated/)
-- [CCL](https://www.screener.in/company/CCL/consolidated/)
 - [NTPC](https://www.screener.in/company/NTPC/consolidated/)
 - [GAIL](https://www.screener.in/company/GAIL/consolidated/)
 - [VAML](https://www.screener.in/company/VAML/consolidated/)
 - [BEL](https://www.screener.in/company/BEL/consolidated/)
 - [TRENT](https://www.screener.in/company/TRENT/consolidated/)
-- [POWERGRID](https://www.screener.in/company/POWERGRID/consolidated/)
 - [EIHOTEL](https://www.screener.in/company/EIHOTEL/consolidated/)
+- [POWERGRID](https://www.screener.in/company/POWERGRID/consolidated/)
 - [CHALET](https://www.screener.in/company/CHALET/consolidated/)
 
 *Volume surge = mean(last 5d volume) ÷ mean(prior 20d volume), NSE EQ series. Liquidity floor: avg turnover ≥ Rs 20 cr/day. Not investment advice.*
