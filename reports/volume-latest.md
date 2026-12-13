@@ -1,6 +1,6 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-12-12 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-12-13 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
@@ -42,8 +42,8 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 | 30 | Rossell Techsys Ltd | ROSSTECH | 6599 | **2.79×** | 294,809 | 105,528 | 6.7% | 23.09% | 49.6358 |
 | 31 | Elecon Engineering Company Ltd | ELECON | 9825 | **2.74×** | 1,163,979 | 425,398 | -0.4% | 41.66% | 52.7593 |
 | 32 | Bharat Forge Ltd | BHARATFORG | 92945 | **2.7×** | 3,438,415 | 1,272,035 | 5.4% | 36.03% | 672.453 |
-| 33 | Suven Life Sciences Ltd | SUVEN | 8254 | **2.6×** | 1,407,684 | 540,476 | -1.1% | 10.35% | 42.2233 |
-| 34 | Gujarat Fluorochemicals Ltd | FLUOROCHEM | 62259 | **2.6×** | 318,808 | 122,663 | 9.4% | 45.44% | 175.3 |
+| 33 | Gujarat Fluorochemicals Ltd | FLUOROCHEM | 62259 | **2.6×** | 318,808 | 122,663 | 9.4% | 45.44% | 175.3 |
+| 34 | Suven Life Sciences Ltd | SUVEN | 8254 | **2.6×** | 1,407,684 | 540,476 | -1.1% | 10.35% | 42.2233 |
 | 35 | Ola Electric Mobility Ltd | OLAELEC | 16686 | **2.55×** | 202,533,351 | 79,314,862 | -2.1% | 16.28% | 673.097 |
 | 36 | PCBL Chemical Ltd | PCBL | 10604 | **2.53×** | 1,383,771 | 547,562 | 3.8% | 50.08% | 38.293 |
 | 37 | Varroc Engineering Ltd | VARROC | 12635 | **2.36×** | 420,039 | 178,359 | -0.1% | 37.73% | 35.4386 |
@@ -55,13 +55,13 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 | 43 | Zetwerk Manufacturing Businesses Ltd | ZETWERK | 38448 | **2.13×** | 14,215,172 | 6,658,239 | 12.6% | 15.47% | 306.268 |
 | 44 | Wockhardt Ltd | WOCKPHARMA | 37929 | **2.11×** | 1,912,072 | 904,933 | -2.9% | 40.82% | 470.206 |
 | 45 | Central Bank of India | CENTRALBK | 32223 | **2.11×** | 27,100,123 | 12,820,741 | 8.2% | 37.95% | 95.137 |
-| 46 | Hexaware Technologies Ltd | HEXT | 29860 | **2.06×** | 770,022 | 374,638 | 2% | 42.45% | 38.4292 |
-| 47 | Apollo Tyres Ltd | APOLLOTYRE | 29011 | **2.06×** | 1,871,198 | 909,698 | 11% | 25.83% | 82.4395 |
+| 46 | Apollo Tyres Ltd | APOLLOTYRE | 29011 | **2.06×** | 1,871,198 | 909,698 | 11% | 25.83% | 82.4395 |
+| 47 | Hexaware Technologies Ltd | HEXT | 29860 | **2.06×** | 770,022 | 374,638 | 2% | 42.45% | 38.4292 |
 | 48 | OneSource Specialty Pharma Ltd | ONESOURCE | 16189 | **2.05×** | 486,966 | 237,844 | -2.5% | 62.98% | 68.7191 |
 | 49 | Redington Ltd | REDINGTON | 24298 | **2.04×** | 5,201,218 | 2,544,594 | 0.2% | 41.11% | 167.305 |
 | 50 | Mphasis Ltd | MPHASIS | 45899 | **2.02×** | 1,326,675 | 658,067 | 1.4% | 44% | 325.097 |
-| 51 | Corona Remedies Ltd | CORONA | 16430 | **1.99×** | 214,659 | 107,974 | 13.6% | 30.46% | 54.6405 |
-| 52 | ZF Commercial Vehicle Control System India Ltd | ZFCVINDIA | 23530 | **1.99×** | 137,165 | 68,881 | -1.3% | 61.45% | 28.738 |
+| 51 | ZF Commercial Vehicle Control System India Ltd | ZFCVINDIA | 23530 | **1.99×** | 137,165 | 68,881 | -1.3% | 61.45% | 28.738 |
+| 52 | Corona Remedies Ltd | CORONA | 16430 | **1.99×** | 214,659 | 107,974 | 13.6% | 30.46% | 54.6405 |
 | 53 | AIA Engineering Ltd | AIAENG | 28997 | **1.96×** | 200,122 | 102,287 | -3.1% | 58.82% | 63.4758 |
 | 54 | Arvind Ltd | ARVIND | 14201 | **1.94×** | 796,976 | 409,833 | 5.1% | 41.09% | 41.596 |
 | 55 | Cartrade Tech Ltd | CARTRADE | 12488 | **1.92×** | 414,418 | 216,356 | -0.2% | 42.99% | 107.606 |
@@ -73,24 +73,24 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 | 61 | Patanjali Foods Ltd | PATANJALI | 36288 | **1.83×** | 5,271,838 | 2,888,223 | -15.1% | 31.85% | 197.676 |
 | 62 | SPR Auto Technologies Ltd | SHRIPISTON | 20122 | **1.8×** | 90,726 | 50,502 | 2.9% | 79.81% | 38.8655 |
 | 63 | IFCI Ltd | IFCI | 14746 | **1.79×** | 19,465,468 | 10,861,737 | -0.8% | 34.97% | 110.317 |
-| 64 | UCO Bank | UCOBANK | 30559 | **1.78×** | 10,883,206 | 6,113,100 | 0.6% | 33.03% | 26.4337 |
-| 65 | Chambal Fertilisers & Chemicals Ltd | CHAMBLFERT | 13955 | **1.78×** | 648,760 | 364,033 | -1.4% | 60.46% | 22.8229 |
-| 66 | PC Jeweller Ltd | PCJEWELLER | 14122 | **1.77×** | 478,802,018 | 270,699,876 | -8.6% | 31.47% | 730.43 |
-| 67 | Lohia Corp Ltd | LCL | 5087 | **1.77×** | 673,201 | 380,543 | 2.5% | 51.62% | 32.6296 |
+| 64 | Chambal Fertilisers & Chemicals Ltd | CHAMBLFERT | 13955 | **1.78×** | 648,760 | 364,033 | -1.4% | 60.46% | 22.8229 |
+| 65 | UCO Bank | UCOBANK | 30559 | **1.78×** | 10,883,206 | 6,113,100 | 0.6% | 33.03% | 26.4337 |
+| 66 | Lohia Corp Ltd | LCL | 5087 | **1.77×** | 673,201 | 380,543 | 2.5% | 51.62% | 32.6296 |
+| 67 | PC Jeweller Ltd | PCJEWELLER | 14122 | **1.77×** | 478,802,018 | 270,699,876 | -8.6% | 31.47% | 730.43 |
 | 68 | Force Motors Ltd | FORCEMOT | 32440 | **1.76×** | 175,991 | 100,200 | 7.3% | 21.62% | 422.607 |
 | 69 | Devyani International Ltd | DEVYANI | 15817 | **1.73×** | 2,161,832 | 1,249,069 | 2.1% | 19.75% | 27.5996 |
 | 70 | Mrs Bectors Food Specialities Ltd | BECTORFOOD | 6710 | **1.73×** | 1,576,994 | 913,763 | -2.2% | 47% | 36.3151 |
 | 71 | Paisalo Digital Ltd | PAISALO | 6921 | **1.72×** | 7,250,542 | 4,216,269 | 1.7% | 33.76% | 53.3991 |
 | 72 | Dr Reddys Laboratories Ltd | DRREDDY | 114252 | **1.71×** | 2,830,917 | 1,658,855 | -1.1% | 47.73% | 402.857 |
-| 73 | Dixon Technologies (India) Ltd | DIXON | 76027 | **1.7×** | 541,616 | 318,341 | -2.8% | 19.62% | 705.846 |
-| 74 | Shivalik Bimetal Controls Ltd | SBCL | 7277 | **1.7×** | 319,699 | 187,669 | 6.9% | 42.81% | 39.9689 |
+| 73 | Shivalik Bimetal Controls Ltd | SBCL | 7277 | **1.7×** | 319,699 | 187,669 | 6.9% | 42.81% | 39.9689 |
+| 74 | Dixon Technologies (India) Ltd | DIXON | 76027 | **1.7×** | 541,616 | 318,341 | -2.8% | 19.62% | 705.846 |
 | 75 | Blue Jet Healthcare Ltd | BLUEJET | 9436 | **1.68×** | 790,987 | 472,004 | -4.6% | 47.37% | 39.5426 |
 | 76 | Jyoti CNC Automation Ltd | JYOTICNC | 27150 | **1.66×** | 837,132 | 505,777 | 6.7% | 46.89% | 98.6231 |
 | 77 | TTK Prestige Ltd | TTKPRESTIG | 7098 | **1.65×** | 436,374 | 263,716 | 3.5% | 47.99% | 22.1215 |
-| 78 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13053 | **1.64×** | 8,771,037 | 5,360,756 | 5.6% | 30.54% | 174.14 |
-| 79 | Triveni Engineering and Industries Ltd | TRIVENI | 5880 | **1.64×** | 1,501,843 | 917,820 | 0.4% | 47.72% | 40.982 |
-| 80 | Blackbuck Ltd | BLACKBUCK | 9587 | **1.6×** | 595,586 | 371,190 | 2.8% | 48.68% | 30.395 |
-| 81 | HCL Technologies Ltd | HCLTECH | 416846 | **1.6×** | 5,307,125 | 3,308,353 | 6.8% | 45.85% | 821.169 |
+| 78 | Triveni Engineering and Industries Ltd | TRIVENI | 5880 | **1.64×** | 1,501,843 | 917,820 | 0.4% | 47.72% | 40.982 |
+| 79 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13053 | **1.64×** | 8,771,037 | 5,360,756 | 5.6% | 30.54% | 174.14 |
+| 80 | HCL Technologies Ltd | HCLTECH | 416846 | **1.6×** | 5,307,125 | 3,308,353 | 6.8% | 45.85% | 821.169 |
+| 81 | Blackbuck Ltd | BLACKBUCK | 9587 | **1.6×** | 595,586 | 371,190 | 2.8% | 48.68% | 30.395 |
 | 82 | Tilaknagar Industries Ltd | TI | 13816 | **1.58×** | 1,071,628 | 676,445 | 1.5% | 47.66% | 62.1379 |
 | 83 | Atul Ltd | ATUL | 14880 | **1.58×** | 44,852 | 28,298 | 1% | 77.89% | 22.5862 |
 | 84 | Orchid Pharma Ltd | ORCHPHARMA | 6675 | **1.57×** | 197,606 | 125,844 | 2.7% | 53% | 22.4303 |
@@ -98,8 +98,8 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 | 86 | Eternal Ltd | ETERNAL | 393734 | **1.56×** | 30,982,535 | 19,818,529 | 9.8% | 46.94% | 1233.91 |
 | 87 | Sri Lotus Developers & Realty Ltd | LOTUSDEV | 11501 | **1.54×** | 1,550,619 | 1,006,155 | 0.1% | 42.7% | 35.5567 |
 | 88 | Tenneco Clean Air India Ltd | TENNIND | 20007 | **1.53×** | 1,775,698 | 1,161,467 | 9.6% | 42.42% | 83.6394 |
-| 89 | Dhoot Transmission Ltd | DHOOTTRANS | 36541 | **1.51×** | 736,301 | 486,220 | 8.6% | 23.37% | 128.318 |
-| 90 | RBL Bank Ltd | RBLBANK | 64615 | **1.51×** | 5,992,946 | 3,965,605 | 1.7% | 63.36% | 248.932 |
+| 89 | RBL Bank Ltd | RBLBANK | 64615 | **1.51×** | 5,992,946 | 3,965,605 | 1.7% | 63.36% | 248.932 |
+| 90 | Dhoot Transmission Ltd | DHOOTTRANS | 36541 | **1.51×** | 736,301 | 486,220 | 8.6% | 23.37% | 128.318 |
 | 91 | SRF Ltd | SRF | 79442 | **1.5×** | 399,638 | 266,728 | 3% | 62.45% | 108.236 |
 
 ## Sources
@@ -136,8 +136,8 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 - [ROSSTECH](https://www.screener.in/company/ROSSTECH/consolidated/)
 - [ELECON](https://www.screener.in/company/ELECON/consolidated/)
 - [BHARATFORG](https://www.screener.in/company/BHARATFORG/consolidated/)
-- [SUVEN](https://www.screener.in/company/SUVEN/consolidated/)
 - [FLUOROCHEM](https://www.screener.in/company/FLUOROCHEM/consolidated/)
+- [SUVEN](https://www.screener.in/company/SUVEN/consolidated/)
 - [OLAELEC](https://www.screener.in/company/OLAELEC/consolidated/)
 - [PCBL](https://www.screener.in/company/PCBL/consolidated/)
 - [VARROC](https://www.screener.in/company/VARROC/consolidated/)
@@ -149,13 +149,13 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 - [ZETWERK](https://www.screener.in/company/ZETWERK/consolidated/)
 - [WOCKPHARMA](https://www.screener.in/company/WOCKPHARMA/consolidated/)
 - [CENTRALBK](https://www.screener.in/company/CENTRALBK/consolidated/)
-- [HEXT](https://www.screener.in/company/HEXT/consolidated/)
 - [APOLLOTYRE](https://www.screener.in/company/APOLLOTYRE/consolidated/)
+- [HEXT](https://www.screener.in/company/HEXT/consolidated/)
 - [ONESOURCE](https://www.screener.in/company/ONESOURCE/consolidated/)
 - [REDINGTON](https://www.screener.in/company/REDINGTON/consolidated/)
 - [MPHASIS](https://www.screener.in/company/MPHASIS/consolidated/)
-- [CORONA](https://www.screener.in/company/CORONA/consolidated/)
 - [ZFCVINDIA](https://www.screener.in/company/ZFCVINDIA/consolidated/)
+- [CORONA](https://www.screener.in/company/CORONA/consolidated/)
 - [AIAENG](https://www.screener.in/company/AIAENG/consolidated/)
 - [ARVIND](https://www.screener.in/company/ARVIND/consolidated/)
 - [CARTRADE](https://www.screener.in/company/CARTRADE/consolidated/)
@@ -167,24 +167,24 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 - [PATANJALI](https://www.screener.in/company/PATANJALI/consolidated/)
 - [SHRIPISTON](https://www.screener.in/company/SHRIPISTON/consolidated/)
 - [IFCI](https://www.screener.in/company/IFCI/consolidated/)
-- [UCOBANK](https://www.screener.in/company/UCOBANK/consolidated/)
 - [CHAMBLFERT](https://www.screener.in/company/CHAMBLFERT/consolidated/)
-- [PCJEWELLER](https://www.screener.in/company/PCJEWELLER/consolidated/)
+- [UCOBANK](https://www.screener.in/company/UCOBANK/consolidated/)
 - [LCL](https://www.screener.in/company/LCL/consolidated/)
+- [PCJEWELLER](https://www.screener.in/company/PCJEWELLER/consolidated/)
 - [FORCEMOT](https://www.screener.in/company/FORCEMOT/consolidated/)
 - [DEVYANI](https://www.screener.in/company/DEVYANI/consolidated/)
 - [BECTORFOOD](https://www.screener.in/company/BECTORFOOD/consolidated/)
 - [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
 - [DRREDDY](https://www.screener.in/company/DRREDDY/consolidated/)
-- [DIXON](https://www.screener.in/company/DIXON/consolidated/)
 - [SBCL](https://www.screener.in/company/SBCL/consolidated/)
+- [DIXON](https://www.screener.in/company/DIXON/consolidated/)
 - [BLUEJET](https://www.screener.in/company/BLUEJET/consolidated/)
 - [JYOTICNC](https://www.screener.in/company/JYOTICNC/consolidated/)
 - [TTKPRESTIG](https://www.screener.in/company/TTKPRESTIG/consolidated/)
-- [CROMPTON](https://www.screener.in/company/CROMPTON/consolidated/)
 - [TRIVENI](https://www.screener.in/company/TRIVENI/consolidated/)
-- [BLACKBUCK](https://www.screener.in/company/BLACKBUCK/consolidated/)
+- [CROMPTON](https://www.screener.in/company/CROMPTON/consolidated/)
 - [HCLTECH](https://www.screener.in/company/HCLTECH/consolidated/)
+- [BLACKBUCK](https://www.screener.in/company/BLACKBUCK/consolidated/)
 - [TI](https://www.screener.in/company/TI/consolidated/)
 - [ATUL](https://www.screener.in/company/ATUL/consolidated/)
 - [ORCHPHARMA](https://www.screener.in/company/ORCHPHARMA/consolidated/)
@@ -192,8 +192,8 @@ Scanned **2667** NSE EQ symbols over **25** trading days; **91** are ≥ Rs 5000
 - [ETERNAL](https://www.screener.in/company/ETERNAL/consolidated/)
 - [LOTUSDEV](https://www.screener.in/company/LOTUSDEV/consolidated/)
 - [TENNIND](https://www.screener.in/company/TENNIND/consolidated/)
-- [DHOOTTRANS](https://www.screener.in/company/DHOOTTRANS/consolidated/)
 - [RBLBANK](https://www.screener.in/company/RBLBANK/consolidated/)
+- [DHOOTTRANS](https://www.screener.in/company/DHOOTTRANS/consolidated/)
 - [SRF](https://www.screener.in/company/SRF/consolidated/)
 
 *Volume surge = mean(last 5d volume) ÷ mean(prior 20d volume), NSE EQ series. Liquidity floor: avg turnover ≥ Rs 20 cr/day. Not investment advice.*
