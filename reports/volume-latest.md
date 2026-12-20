@@ -1,6 +1,6 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-12-19 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-12-20 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
@@ -43,8 +43,8 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 | 31 | Waaree Energies Ltd | WAAREEENER | 60953 | **3.16×** | 1,731,611 | 547,967 | -10.9% | 30.27% | 378.517 |
 | 32 | Ircon International Ltd | IRCON | 10138 | **3.14×** | 5,662,424 | 1,802,892 | 0.5% | 26.88% | 62.2777 |
 | 33 | Shreeji Shipping Global Ltd | SHREEJISPG | 15612 | **3.07×** | 2,084,288 | 678,860 | 3.8% | 38.15% | 189.152 |
-| 34 | Amagi Media Labs Ltd | AMAGI | 11957 | **2.95×** | 644,291 | 218,507 | -3.5% | 75.95% | 35.6714 |
-| 35 | SBI Funds Management Ltd | SBIFUNDS | 111801 | **2.95×** | 3,104,371 | 1,053,050 | 6.4% | 64.8% | 168.596 |
+| 34 | SBI Funds Management Ltd | SBIFUNDS | 111801 | **2.95×** | 3,104,371 | 1,053,050 | 6.4% | 64.8% | 168.596 |
+| 35 | Amagi Media Labs Ltd | AMAGI | 11957 | **2.95×** | 644,291 | 218,507 | -3.5% | 75.95% | 35.6714 |
 | 36 | Central Mine Planning & Design Institute Ltd | CMPDI | 15902 | **2.8×** | 7,279,921 | 2,600,725 | 14.4% | 19.85% | 152.679 |
 | 37 | Graphite India Ltd | GRAPHITE | 16965 | **2.71×** | 1,776,123 | 656,255 | 6.3% | 20.76% | 149.478 |
 | 38 | Gokaldas Exports Ltd | GOKEX | 6842 | **2.68×** | 2,886,465 | 1,075,115 | 5.2% | 31.62% | 269.254 |
@@ -57,8 +57,8 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 | 45 | AGI Infra Ltd | AGIIL | 5129 | **2.49×** | 3,952,123 | 1,584,690 | 8% | 31.37% | 153.614 |
 | 46 | Sun Pharma Advanced Research Company Ltd | SPARC | 5747 | **2.45×** | 1,349,624 | 551,209 | 1% | 34.86% | 24.2416 |
 | 47 | Shipping Corporation of India Ltd | SCI | 9524 | **2.42×** | 3,928,068 | 1,624,144 | -16.5% | 36.37% | 85.3468 |
-| 48 | Vedanta Oil and Gas Ltd | VOGL | 10433 | **2.4×** | 20,662,741 | 8,619,841 | -7.8% | 47.35% | 57.5992 |
-| 49 | Swiggy Ltd | SWIGGY | 58795 | **2.4×** | 97,890,493 | 40,725,718 | -1.9% | 12.79% | 2070.8 |
+| 48 | Swiggy Ltd | SWIGGY | 58795 | **2.4×** | 97,890,493 | 40,725,718 | -1.9% | 12.79% | 2070.8 |
+| 49 | Vedanta Oil and Gas Ltd | VOGL | 10433 | **2.4×** | 20,662,741 | 8,619,841 | -7.8% | 47.35% | 57.5992 |
 | 50 | Glenmark Pharmaceuticals Ltd | GLENMARK | 91624 | **2.39×** | 1,623,312 | 680,494 | 7.5% | 42.17% | 510.125 |
 | 51 | Ramkrishna Forgings Ltd | RKFORGE | 17160 | **2.37×** | 1,631,168 | 688,711 | 10.2% | 55.4% | 146.65 |
 | 52 | Coromandel International Ltd | COROMANDEL | 62558 | **2.36×** | 443,142 | 187,588 | 6.3% | 48.33% | 91.3374 |
@@ -76,17 +76,17 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 | 64 | Jubilant Foodworks Ltd | JUBLFOOD | 28334 | **2.14×** | 2,806,213 | 1,308,345 | 3.5% | 55.87% | 119.576 |
 | 65 | Radico Khaitan Ltd | RADICO | 57213 | **2.1×** | 764,246 | 363,430 | -8.2% | 65.08% | 332.451 |
 | 66 | Rubicon Research Ltd | RUBICON | 36291 | **2.06×** | 397,088 | 192,659 | 10.7% | 44.63% | 84.1204 |
-| 67 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13994 | **2.04×** | 13,306,589 | 6,532,230 | 7.2% | 38.43% | 277.003 |
-| 68 | Biocon Ltd | BIOCON | 70892 | **2.04×** | 6,731,000 | 3,299,904 | 6.9% | 68.58% | 285.778 |
+| 67 | Biocon Ltd | BIOCON | 70892 | **2.04×** | 6,731,000 | 3,299,904 | 6.9% | 68.58% | 285.778 |
+| 68 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13994 | **2.04×** | 13,306,589 | 6,532,230 | 7.2% | 38.43% | 277.003 |
 | 69 | Piramal Finance Ltd | PIRAMALFIN | 43596 | **2.03×** | 596,018 | 293,781 | 2.3% | 33.08% | 107.733 |
 | 70 | Sansera Engineering Ltd | SANSERA | 32870 | **1.94×** | 345,255 | 177,889 | -2.6% | 56.74% | 183.155 |
 | 71 | Black Box Ltd | BBOX | 19563 | **1.91×** | 3,899,194 | 2,036,555 | 2.4% | 8.04% | 426.648 |
-| 72 | ACC Ltd | ACC | 20232 | **1.9×** | 245,365 | 129,332 | -9.1% | 56.1% | 27.4956 |
-| 73 | DOMS Industries Ltd | DOMS | 15284 | **1.9×** | 93,806 | 49,311 | 8.6% | 53.1% | 23.0001 |
+| 72 | DOMS Industries Ltd | DOMS | 15284 | **1.9×** | 93,806 | 49,311 | 8.6% | 53.1% | 23.0001 |
+| 73 | ACC Ltd | ACC | 20232 | **1.9×** | 245,365 | 129,332 | -9.1% | 56.1% | 27.4956 |
 | 74 | Tata Capital Ltd | TATACAP | 145790 | **1.89×** | 1,983,602 | 1,050,334 | 1.6% | 79.83% | 67.7475 |
 | 75 | Berger Paints India Ltd | BERGEPAINT | 51677 | **1.87×** | 1,160,340 | 620,021 | 0.9% | 50.09% | 51.2628 |
-| 76 | Delhivery Ltd | DELHIVERY | 35454 | **1.86×** | 5,235,059 | 2,820,259 | 1.2% | 70.83% | 247.664 |
-| 77 | Samvardhana Motherson International Ltd | MOTHERSON | 177098 | **1.86×** | 33,949,546 | 18,246,911 | -1.8% | 49.2% | 575.259 |
+| 76 | Samvardhana Motherson International Ltd | MOTHERSON | 177098 | **1.86×** | 33,949,546 | 18,246,911 | -1.8% | 49.2% | 575.259 |
+| 77 | Delhivery Ltd | DELHIVERY | 35454 | **1.86×** | 5,235,059 | 2,820,259 | 1.2% | 70.83% | 247.664 |
 | 78 | Five-Star Business Finance Ltd | FIVESTAR | 10176 | **1.82×** | 1,326,245 | 728,679 | -3.1% | 54.91% | 46.6572 |
 | 79 | Chambal Fertilisers & Chemicals Ltd | CHAMBLFERT | 13574 | **1.8×** | 712,160 | 395,006 | -2.7% | 41.84% | 24.4474 |
 | 80 | JM Financial Ltd | JMFINANCIL | 10355 | **1.79×** | 2,641,963 | 1,471,937 | -1.4% | 52.9% | 28.853 |
@@ -99,14 +99,14 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 | 87 | Embassy Developments Ltd | EMBDL | 7210 | **1.57×** | 4,097,700 | 2,611,206 | 1.7% | 34.84% | 20.8197 |
 | 88 | Akums Drugs & Pharmaceuticals Ltd | AKUMS | 14756 | **1.56×** | 621,253 | 397,970 | 4.1% | 46.4% | 56.3424 |
 | 89 | Vardhman Textiles Ltd | VTL | 15174 | **1.55×** | 378,723 | 244,015 | -0.4% | 56.07% | 20.2133 |
-| 90 | Parag Milk Foods Ltd | PARAGMILK | 5290 | **1.54×** | 3,985,072 | 2,586,953 | 4.6% | 15.36% | 152.27 |
+| 90 | Centum Electronics Ltd | CENTUM | 7772 | **1.54×** | 272,692 | 176,961 | 22% | 17.17% | 132.736 |
 | 91 | Tourism Finance Corporation of India Ltd | TFCILTD | 7772 | **1.54×** | 9,944,084 | 6,476,110 | 1.4% | 69.43% | 164.879 |
-| 92 | Centum Electronics Ltd | CENTUM | 7772 | **1.54×** | 272,692 | 176,961 | 22% | 17.17% | 132.736 |
+| 92 | Parag Milk Foods Ltd | PARAGMILK | 5290 | **1.54×** | 3,985,072 | 2,586,953 | 4.6% | 15.36% | 152.27 |
 | 93 | Tata Elxsi Ltd | TATAELXSI | 23428 | **1.53×** | 917,491 | 599,308 | -4% | 11.57% | 343.972 |
 | 94 | Jaiprakash Power Ventures Ltd | JPPOWER | 8012 | **1.51×** | 34,925,306 | 23,158,242 | -6.6% | 34.2% | 41.8005 |
 | 95 | Shilpa Medicare Ltd | SHILPAMED | 19382 | **1.51×** | 1,104,935 | 729,831 | 10.6% | 47.43% | 106.694 |
-| 96 | Paisalo Digital Ltd | PAISALO | 7070 | **1.5×** | 8,305,621 | 5,549,613 | 0.2% | 33.65% | 61.6547 |
-| 97 | BSE Ltd | BSE | 176088 | **1.5×** | 5,273,842 | 3,515,270 | 5.7% | 37.5% | 2184.43 |
+| 96 | BSE Ltd | BSE | 176088 | **1.5×** | 5,273,842 | 3,515,270 | 5.7% | 37.5% | 2184.43 |
+| 97 | Paisalo Digital Ltd | PAISALO | 7070 | **1.5×** | 8,305,621 | 5,549,613 | 0.2% | 33.65% | 61.6547 |
 
 ## Sources
 
@@ -143,8 +143,8 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 - [WAAREEENER](https://www.screener.in/company/WAAREEENER/consolidated/)
 - [IRCON](https://www.screener.in/company/IRCON/consolidated/)
 - [SHREEJISPG](https://www.screener.in/company/SHREEJISPG/consolidated/)
-- [AMAGI](https://www.screener.in/company/AMAGI/consolidated/)
 - [SBIFUNDS](https://www.screener.in/company/SBIFUNDS/consolidated/)
+- [AMAGI](https://www.screener.in/company/AMAGI/consolidated/)
 - [CMPDI](https://www.screener.in/company/CMPDI/consolidated/)
 - [GRAPHITE](https://www.screener.in/company/GRAPHITE/consolidated/)
 - [GOKEX](https://www.screener.in/company/GOKEX/consolidated/)
@@ -157,8 +157,8 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 - [AGIIL](https://www.screener.in/company/AGIIL/consolidated/)
 - [SPARC](https://www.screener.in/company/SPARC/consolidated/)
 - [SCI](https://www.screener.in/company/SCI/consolidated/)
-- [VOGL](https://www.screener.in/company/VOGL/consolidated/)
 - [SWIGGY](https://www.screener.in/company/SWIGGY/consolidated/)
+- [VOGL](https://www.screener.in/company/VOGL/consolidated/)
 - [GLENMARK](https://www.screener.in/company/GLENMARK/consolidated/)
 - [RKFORGE](https://www.screener.in/company/RKFORGE/consolidated/)
 - [COROMANDEL](https://www.screener.in/company/COROMANDEL/consolidated/)
@@ -176,17 +176,17 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 - [JUBLFOOD](https://www.screener.in/company/JUBLFOOD/consolidated/)
 - [RADICO](https://www.screener.in/company/RADICO/consolidated/)
 - [RUBICON](https://www.screener.in/company/RUBICON/consolidated/)
-- [CROMPTON](https://www.screener.in/company/CROMPTON/consolidated/)
 - [BIOCON](https://www.screener.in/company/BIOCON/consolidated/)
+- [CROMPTON](https://www.screener.in/company/CROMPTON/consolidated/)
 - [PIRAMALFIN](https://www.screener.in/company/PIRAMALFIN/consolidated/)
 - [SANSERA](https://www.screener.in/company/SANSERA/consolidated/)
 - [BBOX](https://www.screener.in/company/BBOX/consolidated/)
-- [ACC](https://www.screener.in/company/ACC/consolidated/)
 - [DOMS](https://www.screener.in/company/DOMS/consolidated/)
+- [ACC](https://www.screener.in/company/ACC/consolidated/)
 - [TATACAP](https://www.screener.in/company/TATACAP/consolidated/)
 - [BERGEPAINT](https://www.screener.in/company/BERGEPAINT/consolidated/)
-- [DELHIVERY](https://www.screener.in/company/DELHIVERY/consolidated/)
 - [MOTHERSON](https://www.screener.in/company/MOTHERSON/consolidated/)
+- [DELHIVERY](https://www.screener.in/company/DELHIVERY/consolidated/)
 - [FIVESTAR](https://www.screener.in/company/FIVESTAR/consolidated/)
 - [CHAMBLFERT](https://www.screener.in/company/CHAMBLFERT/consolidated/)
 - [JMFINANCIL](https://www.screener.in/company/JMFINANCIL/consolidated/)
@@ -199,13 +199,13 @@ Scanned **2670** NSE EQ symbols over **25** trading days; **97** are ≥ Rs 5000
 - [EMBDL](https://www.screener.in/company/EMBDL/consolidated/)
 - [AKUMS](https://www.screener.in/company/AKUMS/consolidated/)
 - [VTL](https://www.screener.in/company/VTL/consolidated/)
-- [PARAGMILK](https://www.screener.in/company/PARAGMILK/consolidated/)
-- [TFCILTD](https://www.screener.in/company/TFCILTD/consolidated/)
 - [CENTUM](https://www.screener.in/company/CENTUM/consolidated/)
+- [TFCILTD](https://www.screener.in/company/TFCILTD/consolidated/)
+- [PARAGMILK](https://www.screener.in/company/PARAGMILK/consolidated/)
 - [TATAELXSI](https://www.screener.in/company/TATAELXSI/consolidated/)
 - [JPPOWER](https://www.screener.in/company/JPPOWER/consolidated/)
 - [SHILPAMED](https://www.screener.in/company/SHILPAMED/consolidated/)
-- [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
 - [BSE](https://www.screener.in/company/BSE/consolidated/)
+- [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
 
 *Volume surge = mean(last 5d volume) ÷ mean(prior 20d volume), NSE EQ series. Liquidity floor: avg turnover ≥ Rs 20 cr/day. Not investment advice.*
