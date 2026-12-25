@@ -1,6 +1,6 @@
 # Turnaround Hunter — 52-Week-Low Recovery Scan
 
-**Date:** 2026-12-24 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
+**Date:** 2026-12-25 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
 
 > Analytical research, **NOT investment advice**. EBITDA ≈ screener's "Operating Profit"; "improving" and "sector turnaround" are heuristics from numbers + an editable overlay. Verify concalls/filings before acting.
 
@@ -19,7 +19,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 | 7 | Mangalore Refinery And Petrochemicals Ltd | MRPL | 26138 | 9.6% | 120.4% | 2.49× | **80.5** | Strong turnaround setup |
 | 8 | Thermax Ltd | THERMAX | 31906 | 1.4% | 12.8% | 2.81× | **78.4** | Strong turnaround setup |
 | 9 | NBCC (India) Ltd | NBCC | 19510 | 7.9% | 116.3% | 1.97× | **77.1** | Strong turnaround setup |
-| 10 | United Breweries Ltd | UBL | 32249 | 8.2% | 99.2% | 1.86× | **77.1** | Strong turnaround setup |
+| 10 | United Breweries Ltd | UBL | 32250 | 8.2% | 99.2% | 1.86× | **77.1** | Strong turnaround setup |
 | 11 | Havells India Ltd | HAVELLS | 63873 | 1.9% | 30.8% | 1.23× | **76.6** | Strong turnaround setup |
 | 12 | NCC Ltd | NCC | 7083 | 2.7% | 34.4% | 1.21× | **76.6** | Strong turnaround setup |
 | 13 | Supreme Industries Ltd | SUPREMEIND | 36735 | 0.7% | 45.1% | 1.37× | **76.6** | Strong turnaround setup |
