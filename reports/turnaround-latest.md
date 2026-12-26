@@ -1,10 +1,10 @@
 # Turnaround Hunter — 52-Week-Low Recovery Scan
 
-**Date:** 2026-12-25 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
+**Date:** 2026-12-26 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
 
 > Analytical research, **NOT investment advice**. EBITDA ≈ screener's "Operating Profit"; "improving" and "sector turnaround" are heuristics from numbers + an editable overlay. Verify concalls/filings before acting.
 
-Screened **500** names from `universe.txt`; **76** cleared the turnaround filter (small/mid-cap · near 52w low · 4 quarters of positive EBITDA · latest quarter improving).
+Screened **500** names from `universe.txt`; **77** cleared the turnaround filter (small/mid-cap · near 52w low · 4 quarters of positive EBITDA · latest quarter improving).
 
 ## Ranked setups
 
@@ -31,61 +31,62 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 | 19 | KEI Industries Ltd | KEI | 33690 | 0.3% | 40.1% | 1.18× | **73.7** | Strong turnaround setup |
 | 20 | ZF Commercial Vehicle Control System India Ltd | ZFCVINDIA | 22203 | 2% | 26.1% | 1.22× | **73.6** | Strong turnaround setup |
 | 21 | RHI Magnesita India Ltd | RHIM | 7097 | 6.5% | 24.8% | 1.56× | **73.2** | Strong turnaround setup |
-| 22 | Nava Ltd | NAVA | 14813 | 14.7% | 51.4% | 1.29× | **72.4** | Strong turnaround setup |
-| 23 | Shipping Corporation of India Ltd | SCI | 10141 | 11.8% | 105.7% | 1.38× | **72.4** | Strong turnaround setup |
-| 24 | Tata Teleservices (Maharashtra) Ltd | TTML | 5763 | 1.7% | 23.8% | 1.41× | **72.1** | Strong turnaround setup |
-| 25 | IRB Infrastructure Developers Ltd | IRB | 18878 | 0% | 14.1% | 1.03× | **72.0** | Strong turnaround setup |
-| 26 | Torrent Power Ltd | TORNTPOWER | 58050 | 1.8% | 15.4% | 1.51× | **72.0** | Strong turnaround setup |
-| 27 | Intellect Design Arena Ltd | INTELLECT | 6760 | 1.1% | 8.5% | 1.66× | **71.7** | Strong turnaround setup |
-| 28 | Newgen Software Technologies Ltd | NEWGEN | 5235 | 0.3% | 6.9% | 1.95× | **71.7** | Strong turnaround setup |
-| 29 | UPL Ltd | UPL | 40853 | 1.7% | 6.2% | 1.51× | **71.7** | Strong turnaround setup |
-| 30 | National Aluminium Company Ltd | NATIONALUM | 53575 | 2.5% | 25.4% | 1.11× | **70.7** | Strong turnaround setup |
-| 31 | Brainbees Solutions Ltd | FIRSTCRY | 8973 | 11% | 50% | 1.55× | **69.9** | Watch |
-| 32 | Ircon International Ltd | IRCON | 9985 | 10.6% | 61% | 1.44× | **69.7** | Watch |
-| 33 | Premier Energies Ltd | PREMIERENE | 31929 | 6.5% | 31.2% | 1.24× | **69.1** | Watch |
-| 34 | Rail Vikas Nigam Ltd | RVNL | 38260 | 4% | 21.7% | 1.43× | **67.6** | Watch |
-| 35 | 3M India Ltd | 3MINDIA | 30728 | 3.3% | 18.5% | 1.15× | **67.5** | Watch |
-| 36 | Railtel Corporation of India Ltd | RAILTEL | 7541 | 6.8% | 15% | 1.55× | **67.5** | Watch |
-| 37 | Sarda Energy & Minerals Ltd | SARDAEN | 15871 | 6.4% | 0.2% | 1.65× | **67.2** | Watch |
-| 38 | Inventurus Knowledge Solutions Ltd | IKS | 24853 | 14.7% | 63.7% | 1.58× | **66.9** | Watch |
-| 39 | Alkem Laboratories Ltd | ALKEM | 63077 | 9.7% | 11.3% | 1.98× | **66.0** | Watch |
-| 40 | Aditya Birla Lifestyle Brands Ltd | ABLBL | 8892 | 5.2% | 13.6% | 1.17× | **64.8** | Watch |
-| 41 | Gravita India Ltd | GRAVITA | 10158 | 8.6% | 31.4% | 1.22× | **64.6** | Watch |
-| 42 | Blue Dart Express Ltd | BLUEDART | 10786 | 9.8% | 13.9% | 1.29× | **63.1** | Watch |
-| 43 | PCBL Chemical Ltd | PCBL | 9632 | 8.4% | 10.5% | 1.37× | **63.1** | Watch |
-| 44 | Anant Raj Ltd | ANANTRAJ | 14811 | 8.1% | 17.9% | 1.19× | **63.0** | Watch |
-| 45 | Astral Ltd | ASTRAL | 30411 | 1.1% | 1.2% | 1.13× | **62.8** | Watch |
-| 46 | Birlasoft Ltd | BSOFT | 7421 | 1.1% | 0.9% | 1× | **62.8** | Watch |
-| 47 | Indian Railway Catering & Tourism Corporation Ltd | IRCTC | 34028 | 0.2% | 1% | 1.05× | **62.8** | Watch |
-| 48 | Latent View Analytics Ltd | LATENTVIEW | 3746 | 2.8% | 7.1% | 1.05× | **62.8** | Watch |
-| 49 | Sonata Software Ltd | SONATSOFTW | 5888 | 1.4% | 3.5% | 1.05× | **62.8** | Watch |
-| 50 | CRISIL Ltd | CRISIL | 28219 | 4.7% | 14.8% | 1× | **61.7** | Watch |
-| 51 | J K Cements Ltd | JKCEMENT | 38553 | 6.9% | 13.4% | 1× | **61.7** | Watch |
-| 52 | Travel Food Services Ltd | TRAVELFOOD | 14388 | 5.5% | 17% | 1× | **61.7** | Watch |
-| 53 | CCL Products (India) Ltd | CCL | 12443 | 5.2% | 7.6% | 1.15× | **61.4** | Watch |
-| 54 | Jubilant Foodworks Ltd | JUBLFOOD | 27215 | 3.8% | 7.8% | 1.06× | **61.4** | Watch |
-| 55 | Clean Science & Technology Ltd | CLEAN | 6653 | 3.6% | 5.7% | 1.28× | **61.2** | Watch |
-| 56 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13909 | 14.3% | 29.7% | 1.05× | **60.2** | Watch |
-| 57 | Adani Total Gas Ltd | ATGL | 53984 | 8.1% | 11.2% | 1.21× | **60.1** | Watch |
-| 58 | Dabur India Ltd | DABUR | 67468 | 7.3% | 7.5% | 1.37× | **59.8** | Watch |
-| 59 | Emami Ltd | EMAMILTD | 17331 | 11.2% | 25.4% | 1.19× | **57.2** | Watch |
-| 60 | Schaeffler India Ltd | SCHAEFFLER | 57703 | 8% | 17.8% | 1.12× | **57.2** | Watch |
-| 61 | Tenneco Clean Air India Ltd | TENNIND | 18423 | 8.8% | 20.7% | 1.17× | **57.2** | Watch |
-| 62 | Berger Paints India Ltd | BERGEPAINT | 49578 | 8.7% | 5.4% | 1× | **56.9** | Watch |
-| 63 | The Bombay Burmah Trading Corporation Ltd | BBTC | 8389 | 8.5% | 7.1% | 1.23× | **56.7** | Watch |
-| 64 | Lemon Tree Hotels Ltd | LEMONTREE | 8937 | 13.5% | 21.4% | 1.07× | **55.8** | Watch |
-| 65 | Mphasis Ltd | MPHASIS | 43350 | 12.6% | 14.8% | 1.11× | **55.8** | Watch |
-| 66 | Sagility Ltd | SAGILITY | 19044 | 13.7% | 23.4% | 1.17× | **55.8** | Watch |
-| 67 | Usha Martin Ltd | USHAMART | 12936 | 11.9% | 16.8% | 1.15× | **55.8** | Watch |
-| 68 | Concord Biotech Ltd | CONCORDBIO | 11778 | 14% | 18.2% | 1.27× | **55.6** | Watch |
-| 69 | SRF Ltd | SRF | 72058 | 11.7% | 22.2% | 1.21× | **55.6** | Watch |
-| 70 | Indian Energy Exchange Ltd | IEX | 9557 | 7.5% | 6% | 1.16× | **53.8** | Early / unproven |
-| 71 | Jindal Stainless Ltd | JSL | 57773 | 7.4% | 3% | 1.06× | **53.8** | Early / unproven |
-| 72 | Vishal Mega Mart Ltd | VMM | 38754 | 8.7% | 4.3% | 1× | **53.8** | Early / unproven |
-| 73 | Blue Star Ltd | BLUESTARCO | 33207 | 12.8% | 11.5% | 1.16× | **52.7** | Early / unproven |
-| 74 | Olectra Greentech Ltd | OLECTRA | 7956 | 11.8% | 3.4% | 1.35× | **52.2** | Early / unproven |
-| 75 | CIE Automotive India Ltd | CIEINDIA | 14552 | 12.6% | 5.1% | 1.12× | **49.3** | Early / unproven |
-| 76 | JSW Cement Ltd | JSWCEMENT | 16671 | 10.9% | 3.7% | 1× | **49.3** | Early / unproven |
+| 22 | Steel Authority of India Ltd | SAIL | 63300 | 15% | 66.8% | 1.84× | **72.6** | Strong turnaround setup |
+| 23 | Nava Ltd | NAVA | 14813 | 14.7% | 51.4% | 1.29× | **72.4** | Strong turnaround setup |
+| 24 | Shipping Corporation of India Ltd | SCI | 10141 | 11.8% | 105.7% | 1.38× | **72.4** | Strong turnaround setup |
+| 25 | Tata Teleservices (Maharashtra) Ltd | TTML | 5763 | 1.7% | 23.8% | 1.41× | **72.1** | Strong turnaround setup |
+| 26 | IRB Infrastructure Developers Ltd | IRB | 18878 | 0% | 14.1% | 1.03× | **72.0** | Strong turnaround setup |
+| 27 | Torrent Power Ltd | TORNTPOWER | 58050 | 1.8% | 15.4% | 1.51× | **72.0** | Strong turnaround setup |
+| 28 | Intellect Design Arena Ltd | INTELLECT | 6760 | 1.1% | 8.5% | 1.66× | **71.7** | Strong turnaround setup |
+| 29 | Newgen Software Technologies Ltd | NEWGEN | 5235 | 0.3% | 6.9% | 1.95× | **71.7** | Strong turnaround setup |
+| 30 | UPL Ltd | UPL | 40853 | 1.7% | 6.2% | 1.51× | **71.7** | Strong turnaround setup |
+| 31 | National Aluminium Company Ltd | NATIONALUM | 53575 | 2.5% | 25.4% | 1.11× | **70.7** | Strong turnaround setup |
+| 32 | Brainbees Solutions Ltd | FIRSTCRY | 8973 | 11% | 50% | 1.55× | **69.9** | Watch |
+| 33 | Ircon International Ltd | IRCON | 9985 | 10.6% | 61% | 1.44× | **69.7** | Watch |
+| 34 | Premier Energies Ltd | PREMIERENE | 31929 | 6.5% | 31.2% | 1.24× | **69.1** | Watch |
+| 35 | Rail Vikas Nigam Ltd | RVNL | 38260 | 4% | 21.7% | 1.43× | **67.6** | Watch |
+| 36 | 3M India Ltd | 3MINDIA | 30728 | 3.3% | 18.5% | 1.15× | **67.5** | Watch |
+| 37 | Railtel Corporation of India Ltd | RAILTEL | 7541 | 6.8% | 15% | 1.55× | **67.5** | Watch |
+| 38 | Sarda Energy & Minerals Ltd | SARDAEN | 15871 | 6.4% | 0.2% | 1.65× | **67.2** | Watch |
+| 39 | Inventurus Knowledge Solutions Ltd | IKS | 24853 | 14.7% | 63.7% | 1.58× | **66.9** | Watch |
+| 40 | Alkem Laboratories Ltd | ALKEM | 63077 | 9.7% | 11.3% | 1.98× | **66.0** | Watch |
+| 41 | Aditya Birla Lifestyle Brands Ltd | ABLBL | 8892 | 5.2% | 13.6% | 1.17× | **64.8** | Watch |
+| 42 | Gravita India Ltd | GRAVITA | 10158 | 8.6% | 31.4% | 1.22× | **64.6** | Watch |
+| 43 | Blue Dart Express Ltd | BLUEDART | 10786 | 9.8% | 13.9% | 1.29× | **63.1** | Watch |
+| 44 | PCBL Chemical Ltd | PCBL | 9632 | 8.4% | 10.5% | 1.37× | **63.1** | Watch |
+| 45 | Anant Raj Ltd | ANANTRAJ | 14811 | 8.1% | 17.9% | 1.19× | **63.0** | Watch |
+| 46 | Astral Ltd | ASTRAL | 30411 | 1.1% | 1.2% | 1.13× | **62.8** | Watch |
+| 47 | Birlasoft Ltd | BSOFT | 7421 | 1.1% | 0.9% | 1× | **62.8** | Watch |
+| 48 | Indian Railway Catering & Tourism Corporation Ltd | IRCTC | 34028 | 0.2% | 1% | 1.05× | **62.8** | Watch |
+| 49 | Latent View Analytics Ltd | LATENTVIEW | 3746 | 2.8% | 7.1% | 1.05× | **62.8** | Watch |
+| 50 | Sonata Software Ltd | SONATSOFTW | 5888 | 1.4% | 3.5% | 1.05× | **62.8** | Watch |
+| 51 | CRISIL Ltd | CRISIL | 28219 | 4.7% | 14.8% | 1× | **61.7** | Watch |
+| 52 | J K Cements Ltd | JKCEMENT | 38553 | 6.9% | 13.4% | 1× | **61.7** | Watch |
+| 53 | Travel Food Services Ltd | TRAVELFOOD | 14388 | 5.5% | 17% | 1× | **61.7** | Watch |
+| 54 | CCL Products (India) Ltd | CCL | 12443 | 5.2% | 7.6% | 1.15× | **61.4** | Watch |
+| 55 | Jubilant Foodworks Ltd | JUBLFOOD | 27215 | 3.8% | 7.8% | 1.06× | **61.4** | Watch |
+| 56 | Clean Science & Technology Ltd | CLEAN | 6653 | 3.6% | 5.7% | 1.28× | **61.2** | Watch |
+| 57 | Crompton Greaves Consumer Electricals Ltd | CROMPTON | 13909 | 14.3% | 29.7% | 1.05× | **60.2** | Watch |
+| 58 | Adani Total Gas Ltd | ATGL | 53984 | 8.1% | 11.2% | 1.21× | **60.1** | Watch |
+| 59 | Dabur India Ltd | DABUR | 67468 | 7.3% | 7.5% | 1.37× | **59.8** | Watch |
+| 60 | Emami Ltd | EMAMILTD | 17331 | 11.2% | 25.4% | 1.19× | **57.2** | Watch |
+| 61 | Schaeffler India Ltd | SCHAEFFLER | 57703 | 8% | 17.8% | 1.12× | **57.2** | Watch |
+| 62 | Tenneco Clean Air India Ltd | TENNIND | 18423 | 8.8% | 20.7% | 1.17× | **57.2** | Watch |
+| 63 | Berger Paints India Ltd | BERGEPAINT | 49578 | 8.7% | 5.4% | 1× | **56.9** | Watch |
+| 64 | The Bombay Burmah Trading Corporation Ltd | BBTC | 8389 | 8.5% | 7.1% | 1.23× | **56.7** | Watch |
+| 65 | Lemon Tree Hotels Ltd | LEMONTREE | 8937 | 13.5% | 21.4% | 1.07× | **55.8** | Watch |
+| 66 | Mphasis Ltd | MPHASIS | 43350 | 12.6% | 14.8% | 1.11× | **55.8** | Watch |
+| 67 | Sagility Ltd | SAGILITY | 19044 | 13.7% | 23.4% | 1.17× | **55.8** | Watch |
+| 68 | Usha Martin Ltd | USHAMART | 12936 | 11.9% | 16.8% | 1.15× | **55.8** | Watch |
+| 69 | Concord Biotech Ltd | CONCORDBIO | 11778 | 14% | 18.2% | 1.27× | **55.6** | Watch |
+| 70 | SRF Ltd | SRF | 72058 | 11.7% | 22.2% | 1.21× | **55.6** | Watch |
+| 71 | Indian Energy Exchange Ltd | IEX | 9557 | 7.5% | 6% | 1.16× | **53.8** | Early / unproven |
+| 72 | Jindal Stainless Ltd | JSL | 57773 | 7.4% | 3% | 1.06× | **53.8** | Early / unproven |
+| 73 | Vishal Mega Mart Ltd | VMM | 38754 | 8.7% | 4.3% | 1× | **53.8** | Early / unproven |
+| 74 | Blue Star Ltd | BLUESTARCO | 33207 | 12.8% | 11.5% | 1.16× | **52.7** | Early / unproven |
+| 75 | Olectra Greentech Ltd | OLECTRA | 7956 | 11.8% | 3.4% | 1.35× | **52.2** | Early / unproven |
+| 76 | CIE Automotive India Ltd | CIEINDIA | 14552 | 12.6% | 5.1% | 1.12× | **49.3** | Early / unproven |
+| 77 | JSW Cement Ltd | JSWCEMENT | 16671 | 10.9% | 3.7% | 1× | **49.3** | Early / unproven |
 
 ## Detail — EBITDA / OPM trend & sector
 
@@ -257,6 +258,14 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - Sector: Detailed comparison
 - [screener.in](https://www.screener.in/company/RHIM/consolidated/)
 
+### Steel Authority of India Ltd (SAIL) — score 72.6
+- Price 153 · 52w low 133 / high 210 · **15% above low**
+- Operating profit (last quarters): 2769 → 2528 → 2294 → 4409 → 4153 → 4216
+- OPM % (last quarters): 11 → 9 → 8 → 14 → 16 → 13 · YoY Δ 4pp
+- EBITDA YoY 66.8% · QoQ 1.5% · recovery from 4q trough 1.84×
+- Sector: Detailed comparison
+- [screener.in](https://www.screener.in/company/SAIL/consolidated/)
+
 ### Nava Ltd (NAVA) — score 72.4
 - Price 523 · 52w low 456 / high 739 · **14.7% above low**
 - Operating profit (last quarters): 588 → 315 → 443 → 371 → 526 → 477
@@ -274,7 +283,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/SCI/consolidated/)
 
 ### Tata Teleservices (Maharashtra) Ltd (TTML) — score 72.1
-- Price 29.5 · 52w low 29 / high 51 · **1.7% above low**
+- Price 29.5 · 52w low 29 / high 50.4 · **1.7% above low**
 - Operating profit (last quarters): 150 → 130 → 156 → 114 → 133 → 161
 - OPM % (last quarters): 29 → 25 → 31 → 21 → 22 → 26 · YoY Δ 1pp
 - EBITDA YoY 23.8% · QoQ 21.1% · recovery from 4q trough 1.41×
@@ -298,7 +307,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/TORNTPOWER/consolidated/)
 
 ### Intellect Design Arena Ltd (INTELLECT) — score 71.7
-- Price 480 · 52w low 475 / high 1018 · **1.1% above low**
+- Price 480 · 52w low 475 / high 1012 · **1.1% above low**
 - Operating profit (last quarters): 142 → 153 → 100 → 183 → 166 → 166
 - OPM % (last quarters): 20 → 20 → 14 → 22 → 20 → 20 · YoY Δ 0pp
 - EBITDA YoY 8.5% · QoQ 0% · recovery from 4q trough 1.66×
@@ -338,7 +347,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/FIRSTCRY/consolidated/)
 
 ### Ircon International Ltd (IRCON) — score 69.7
-- Price 106 · 52w low 95.8 / high 186 · **10.6% above low**
+- Price 106 · 52w low 95.8 / high 182 · **10.6% above low**
 - Operating profit (last quarters): 200 → 141 → 158 → 267 → 192 → 227
 - OPM % (last quarters): 11 → 7 → 7 → 8 → 10 → 10 · YoY Δ 3pp
 - EBITDA YoY 61% · QoQ 18.2% · recovery from 4q trough 1.44×
@@ -370,7 +379,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/3MINDIA/consolidated/)
 
 ### Railtel Corporation of India Ltd (RAILTEL) — score 67.5
-- Price 235 · 52w low 220 / high 391 · **6.8% above low**
+- Price 235 · 52w low 220 / high 388 · **6.8% above low**
 - Operating profit (last quarters): 67 → 100 → 74 → 98 → 74 → 115
 - OPM % (last quarters): 18 → 23 → 16 → 14 → 16 → 19 · YoY Δ -4pp
 - EBITDA YoY 15% · QoQ 55.4% · recovery from 4q trough 1.55×
@@ -458,7 +467,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/BSOFT/consolidated/)
 
 ### Indian Railway Catering & Tourism Corporation Ltd (IRCTC) — score 62.8
-- Price 425 · 52w low 424 / high 713 · **0.2% above low**
+- Price 425 · 52w low 424 / high 711 · **0.2% above low**
 - Operating profit (last quarters): 397 → 404 → 465 → 399 → 387 → 408
 - OPM % (last quarters): 34 → 35 → 32 → 27 → 28 → 31 · YoY Δ -4pp
 - EBITDA YoY 1% · QoQ 5.4% · recovery from 4q trough 1.05×
@@ -634,7 +643,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/CONCORDBIO/consolidated/)
 
 ### SRF Ltd (SRF) — score 55.6
-- Price 2431 · 52w low 2177 / high 3143 · **11.7% above low**
+- Price 2431 · 52w low 2177 / high 3119 · **11.7% above low**
 - Operating profit (last quarters): 830 → 774 → 780 → 1026 → 1237 → 946
 - OPM % (last quarters): 22 → 21 → 21 → 22 → 25 → 19 · YoY Δ -2pp
 - EBITDA YoY 22.2% · QoQ -23.5% · recovery from 4q trough 1.21×
@@ -721,6 +730,7 @@ Screened **500** names from `universe.txt`; **76** cleared the turnaround filter
 - [KEI](https://www.screener.in/company/KEI/consolidated/)
 - [ZFCVINDIA](https://www.screener.in/company/ZFCVINDIA/consolidated/)
 - [RHIM](https://www.screener.in/company/RHIM/consolidated/)
+- [SAIL](https://www.screener.in/company/SAIL/consolidated/)
 - [NAVA](https://www.screener.in/company/NAVA/consolidated/)
 - [SCI](https://www.screener.in/company/SCI/consolidated/)
 - [TTML](https://www.screener.in/company/TTML/consolidated/)
