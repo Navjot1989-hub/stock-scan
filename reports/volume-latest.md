@@ -1,6 +1,6 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-12-26 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-12-27 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
@@ -32,8 +32,8 @@ Scanned **2679** NSE EQ symbols over **25** trading days; **68** are ≥ Rs 5000
 | 20 | IIFL Finance Ltd | IIFL | 20281 | **4.53×** | 15,063,711 | 3,327,813 | -9.2% | 24.67% | 692.538 |
 | 21 | Tonbo Imaging India Ltd | TONBO | 10201 | **4.14×** | 3,416,672 | 825,855 | 10.1% | 25.71% | 641.25 |
 | 22 | JK Paper Ltd | JKPAPER | 6565 | **3.94×** | 884,131 | 224,609 | 3.3% | 16.63% | 32.0319 |
-| 23 | Engineers India Ltd | ENGINERSIN | 18753 | **3.86×** | 11,237,792 | 2,911,793 | 10% | 18.33% | 373.409 |
-| 24 | Narayana Hrudayalaya Ltd | NH | 40202 | **3.86×** | 756,095 | 195,861 | -7% | 46.44% | 145.906 |
+| 23 | Narayana Hrudayalaya Ltd | NH | 40202 | **3.86×** | 756,095 | 195,861 | -7% | 46.44% | 145.906 |
+| 24 | Engineers India Ltd | ENGINERSIN | 18753 | **3.86×** | 11,237,792 | 2,911,793 | 10% | 18.33% | 373.409 |
 | 25 | Affle 3i Ltd | AFFLE | 21869 | **3.78×** | 812,023 | 215,013 | 5.1% | 37.06% | 126.004 |
 | 26 | Wework India Management Ltd | WEWORK | 9009 | **3.77×** | 331,744 | 87,916 | -3.9% | 54.88% | 20.9691 |
 | 27 | Cyient DLM Ltd | CYIENTDLM | 7392 | **3.69×** | 695,558 | 188,271 | 8.8% | 39.64% | 65.6269 |
@@ -61,8 +61,8 @@ Scanned **2679** NSE EQ symbols over **25** trading days; **68** are ≥ Rs 5000
 | 49 | Mishra Dhatu Nigam Ltd | MIDHANI | 7379 | **1.94×** | 1,708,651 | 881,153 | 3.3% | 39.67% | 68.4189 |
 | 50 | Sudarshan Chemical Industries Ltd | SUDARSCHEM | 9330 | **1.93×** | 351,824 | 182,042 | 3.4% | 40.75% | 40.5326 |
 | 51 | Religare Enterprises Ltd | RELIGARE | 8351 | **1.9×** | 1,194,682 | 628,892 | 1.5% | 63.02% | 27.6047 |
-| 52 | Lumax Auto Technologies Ltd | LUMAXTECH | 17686 | **1.88×** | 189,566 | 101,078 | 6.3% | 32.48% | 47.5236 |
-| 53 | Astral Ltd | ASTRAL | 30411 | **1.88×** | 718,946 | 382,675 | -7.3% | 24.64% | 82.8523 |
+| 52 | Astral Ltd | ASTRAL | 30411 | **1.88×** | 718,946 | 382,675 | -7.3% | 24.64% | 82.8523 |
+| 53 | Lumax Auto Technologies Ltd | LUMAXTECH | 17686 | **1.88×** | 189,566 | 101,078 | 6.3% | 32.48% | 47.5236 |
 | 54 | Ambuja Cements Ltd | AMBUJACEM | 81477 | **1.84×** | 5,062,003 | 2,758,404 | -3.8% | 28.12% | 165.467 |
 | 55 | Aptus Value Housing Finance India Ltd | APTUS | 8269 | **1.83×** | 4,255,276 | 2,329,985 | 0.5% | 47.68% | 69.0801 |
 | 56 | Anant Raj Ltd | ANANTRAJ | 14811 | **1.8×** | 1,834,317 | 1,016,317 | 0.1% | 37.29% | 74.4232 |
@@ -103,8 +103,8 @@ Scanned **2679** NSE EQ symbols over **25** trading days; **68** are ≥ Rs 5000
 - [IIFL](https://www.screener.in/company/IIFL/consolidated/)
 - [TONBO](https://www.screener.in/company/TONBO/consolidated/)
 - [JKPAPER](https://www.screener.in/company/JKPAPER/consolidated/)
-- [ENGINERSIN](https://www.screener.in/company/ENGINERSIN/consolidated/)
 - [NH](https://www.screener.in/company/NH/consolidated/)
+- [ENGINERSIN](https://www.screener.in/company/ENGINERSIN/consolidated/)
 - [AFFLE](https://www.screener.in/company/AFFLE/consolidated/)
 - [WEWORK](https://www.screener.in/company/WEWORK/consolidated/)
 - [CYIENTDLM](https://www.screener.in/company/CYIENTDLM/consolidated/)
@@ -132,8 +132,8 @@ Scanned **2679** NSE EQ symbols over **25** trading days; **68** are ≥ Rs 5000
 - [MIDHANI](https://www.screener.in/company/MIDHANI/consolidated/)
 - [SUDARSCHEM](https://www.screener.in/company/SUDARSCHEM/consolidated/)
 - [RELIGARE](https://www.screener.in/company/RELIGARE/consolidated/)
-- [LUMAXTECH](https://www.screener.in/company/LUMAXTECH/consolidated/)
 - [ASTRAL](https://www.screener.in/company/ASTRAL/consolidated/)
+- [LUMAXTECH](https://www.screener.in/company/LUMAXTECH/consolidated/)
 - [AMBUJACEM](https://www.screener.in/company/AMBUJACEM/consolidated/)
 - [APTUS](https://www.screener.in/company/APTUS/consolidated/)
 - [ANANTRAJ](https://www.screener.in/company/ANANTRAJ/consolidated/)
