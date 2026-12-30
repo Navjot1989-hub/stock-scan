@@ -1,147 +1,139 @@
 # Volume Surge Scanner — NSE large-caps
 
-**Date:** 2026-12-29 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
+**Date:** 2026-12-30 · **Universe:** NSE EQ, market cap ≥ Rs 5000 cr · **Signal:** last 5-day avg volume ≥ 1.5× the prior 20-day avg · **Source:** NSE bhavcopy + screener.in
 
 > Analytical research, **NOT investment advice**. A volume build-up is direction-agnostic — it can precede a breakdown as easily as a breakout. Check the chart, news and delivery quality before acting.
 
-Scanned **2678** NSE EQ symbols over **25** trading days; **65** are ≥ Rs 5000 cr with a qualifying volume surge (avg turnover ≥ Rs 20 cr/day).
+Scanned **2677** NSE EQ symbols over **25** trading days; **61** are ≥ Rs 5000 cr with a qualifying volume surge (avg turnover ≥ Rs 20 cr/day).
 
 ## Ranked by volume surge
 
 | # | Company | Ticker | Mcap (cr) | Vol surge | 5d avg vol | 20d avg vol | 5d price | Deliv % | Turnover (cr/day) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Bosch Ltd | BOSCHLTD | 165178 | **73.13×** | 4,347,540 | 59,447 | -95.1% | 28.25% | 1400.02 |
-| 2 | Jubilant Ingrevia Ltd | JUBLINGREA | 10247 | **57.69×** | 13,946,325 | 241,727 | 10.6% | 14.18% | 922.665 |
-| 3 | JBM Auto Ltd | JBMA | 10531 | **33.68×** | 8,562,016 | 254,215 | 6.6% | 16.62% | 408.496 |
-| 4 | Gujarat Mineral Development Corporation Ltd | GMDCLTD | 13661 | **30.17×** | 18,066,763 | 598,929 | 5.5% | 17.97% | 853.31 |
-| 5 | MMTC Ltd | MMTC | 7606 | **27.91×** | 50,306,053 | 1,802,476 | 2.8% | 12.46% | 265.507 |
-| 6 | Olectra Greentech Ltd | OLECTRA | 8203 | **22.13×** | 6,952,363 | 314,112 | 8.8% | 5.04% | 706.68 |
-| 7 | Westlife Foodworld Ltd | WESTLIFE | 9043 | **20.59×** | 2,918,456 | 141,762 | 0% | 41.57% | 166.978 |
-| 8 | Shipping Corporation of India Ltd | SCI | 10049 | **12.48×** | 26,747,707 | 2,143,072 | 5.1% | 28.57% | 603.773 |
-| 9 | Clean Science & Technology Ltd | CLEAN | 6572 | **11.97×** | 2,022,878 | 168,934 | -0.7% | 41.37% | 129.082 |
-| 10 | SJVN Ltd | SJVN | 23225 | **8.49×** | 92,994,877 | 10,955,935 | 13.6% | 26.36% | 586.976 |
-| 11 | Lumax Industries Ltd | LUMAXIND | 5661 | **8.04×** | 47,010 | 5,848 | 14.9% | 14.2% | 27.9206 |
-| 12 | Tenneco Clean Air India Ltd | TENNIND | 20737 | **8.02×** | 8,771,656 | 1,093,963 | 11.7% | 6.39% | 444.68 |
-| 13 | JSW Holdings Ltd | JSWHL | 14311 | **7.1×** | 154,756 | 21,800 | 1.8% | 20.15% | 214.74 |
-| 14 | Adani Total Gas Ltd | ATGL | 52967 | **6.56×** | 2,176,725 | 331,652 | -3.5% | 25.79% | 108.939 |
-| 15 | Capri Global Capital Ltd | CGCL | 24150 | **6.3×** | 45,147,875 | 7,162,388 | -9.5% | 21.51% | 980.552 |
-| 16 | Vinati Organics Ltd | VINATIORGA | 12359 | **6.14×** | 188,255 | 30,645 | 10.2% | 19.87% | 22.4501 |
-| 17 | Raghav Productivity Enhancers Ltd | RPEL | 9059 | **5.99×** | 548,387 | 91,520 | 7.6% | 38.4% | 107.975 |
-| 18 | Aeroflex Industries Ltd | AEROFLEX | 6718 | **4.95×** | 6,285,097 | 1,270,512 | 2.3% | 32.08% | 332.436 |
-| 19 | Fine Organic Industries Ltd | FINEORG | 21917 | **4.66×** | 142,052 | 30,466 | 18.2% | 19.84% | 102.575 |
-| 20 | Godrej Agrovet Ltd | GODREJAGRO | 11351 | **4.53×** | 549,358 | 121,209 | 1.9% | 58.51% | 32.5702 |
-| 21 | Yes Bank Ltd | YESBANK | 66585 | **4.15×** | 419,422,206 | 101,100,729 | 14.8% | 20.75% | 836.037 |
-| 22 | JK Paper Ltd | JKPAPER | 6489 | **4.09×** | 918,543 | 224,313 | 3.7% | 31.51% | 33.3258 |
-| 23 | Inox Wind Ltd | INOXWIND | 8555 | **3.62×** | 51,136,540 | 14,127,535 | 11.5% | 14.69% | 272.024 |
-| 24 | Wework India Management Ltd | WEWORK | 9042 | **3.46×** | 322,203 | 93,061 | -0% | 34.33% | 20.3374 |
-| 25 | Tonbo Imaging India Ltd | TONBO | 9815 | **3.39×** | 3,079,001 | 907,830 | 0.9% | 22.74% | 585.055 |
-| 26 | BASF India Ltd | BASF | 12165 | **3.29×** | 85,575 | 25,984 | -4.9% | 83.82% | 24.8061 |
-| 27 | Engineers India Ltd | ENGINERSIN | 19286 | **3.23×** | 10,765,943 | 3,336,588 | 4.8% | 20.23% | 361.297 |
-| 28 | Amagi Media Labs Ltd | AMAGI | 13064 | **3.1×** | 1,008,049 | 325,389 | 4.7% | 44.67% | 57.5723 |
-| 29 | Aegis Vopak Terminals Ltd | AEGISVOPAK | 35195 | **2.77×** | 2,005,088 | 724,185 | 3.7% | 42.54% | 64.1988 |
-| 30 | ACC Ltd | ACC | 19791 | **2.75×** | 433,743 | 157,986 | 1% | 24.42% | 45.198 |
-| 31 | Indian Renewable Energy Development Agency Ltd | IREDA | 33107 | **2.67×** | 15,978,340 | 5,973,817 | 0.9% | 26.72% | 187.559 |
-| 32 | IIFL Finance Ltd | IIFL | 20862 | **2.54×** | 11,147,015 | 4,382,017 | 6.2% | 28.74% | 507.911 |
-| 33 | Sahajanand Medical Technologies Ltd | SMT | 6776 | **2.41×** | 1,179,996 | 489,669 | 14.5% | 29.6% | 75.1899 |
-| 34 | Shalimar Paints Ltd | SHALPAINTS | 6779 | **2.38×** | 31,510,189 | 13,234,993 | -25.6% | 37.41% | 365.246 |
-| 35 | Belrise Industries Ltd | BELRISE | 27828 | **2.38×** | 25,198,489 | 10,607,185 | 3.5% | 19.2% | 716.542 |
-| 36 | Waaree Energies Ltd | WAAREEENER | 55100 | **2.37×** | 2,412,470 | 1,019,985 | -2.1% | 24.48% | 466.754 |
-| 37 | Paisalo Digital Ltd | PAISALO | 6855 | **2.35×** | 16,426,026 | 6,999,139 | -3.9% | 25.05% | 119.328 |
-| 38 | Astra Microwave Products Ltd | ASTRAMICRO | 17666 | **2.3×** | 1,036,780 | 449,796 | 3.4% | 35.45% | 191.239 |
-| 39 | Lumax Auto Technologies Ltd | LUMAXTECH | 18720 | **2.29×** | 258,958 | 112,914 | 9.4% | 23.54% | 68.0459 |
-| 40 | Mahindra & Mahindra Financial Services Ltd | M&MFIN | 36291 | **2.27×** | 3,608,328 | 1,590,682 | 0.6% | 46.18% | 91.2382 |
-| 41 | Ambuja Cements Ltd | AMBUJACEM | 81278 | **2.2×** | 5,589,601 | 2,535,689 | 2.3% | 34.8% | 182.587 |
-| 42 | United Spirits Ltd | UNITDSPR | 95647 | **2.16×** | 1,617,629 | 748,231 | -5% | 51.61% | 215.976 |
-| 43 | Vedanta Oil and Gas Ltd | VOGL | 9232 | **2.0×** | 25,080,298 | 12,525,577 | -6% | 36.89% | 59.9622 |
-| 44 | Fiem Industries Ltd | FIEMIND | 5589 | **1.95×** | 107,143 | 55,011 | 2.8% | 47.22% | 21.8279 |
-| 45 | Sudarshan Chemical Industries Ltd | SUDARSCHEM | 9086 | **1.93×** | 357,374 | 184,792 | 2.7% | 49.29% | 41.2074 |
-| 46 | Rentomojo Ltd | RENTOMOJO | 7061 | **1.9×** | 1,316,260 | 691,103 | 8% | 23.69% | 82.4423 |
-| 47 | Tourism Finance Corporation of India Ltd | TFCILTD | 7207 | **1.88×** | 15,334,003 | 8,177,434 | -4.2% | 39.96% | 244.866 |
-| 48 | Gabriel India Ltd | GABRIEL | 28375 | **1.86×** | 457,255 | 245,825 | -1.3% | 8.08% | 66.9547 |
-| 49 | Shivalik Bimetal Controls Ltd | SBCL | 7071 | **1.85×** | 483,209 | 261,337 | -65.4% | 54.85% | 33.0346 |
-| 50 | Natco Pharma Ltd | NATCOPHARM | 16957 | **1.84×** | 1,264,234 | 688,491 | 1.4% | 45.89% | 110.222 |
-| 51 | Symbiotec Pharmalab Ltd | SYMBIOTEC | 11358 | **1.83×** | 764,683 | 417,938 | 3.9% | 39.47% | 135.515 |
-| 52 | Sagility Ltd | SAGILITY | 18753 | **1.83×** | 37,235,671 | 20,340,732 | -7.5% | 52.08% | 152.664 |
-| 53 | Knowledge Marine & Engineering Works Ltd | KMEW | 9237 | **1.8×** | 614,148 | 340,755 | 4% | 39.13% | 45.9055 |
-| 54 | Anant Raj Ltd | ANANTRAJ | 14582 | **1.79×** | 1,806,724 | 1,007,120 | 1% | 30.02% | 73.3283 |
-| 55 | Religare Enterprises Ltd | RELIGARE | 8537 | **1.78×** | 1,189,279 | 668,708 | 2.4% | 54.9% | 27.6729 |
-| 56 | Rategain Travel Technologies Ltd | RATEGAIN | 5887 | **1.76×** | 712,352 | 405,031 | -8.8% | 62.73% | 36.1758 |
-| 57 | Aptus Value Housing Finance India Ltd | APTUS | 8097 | **1.75×** | 4,052,610 | 2,320,343 | 4.2% | 59.6% | 66.0329 |
-| 58 | Astral Ltd | ASTRAL | 30357 | **1.72×** | 675,426 | 393,200 | -5.9% | 39.43% | 77.1566 |
-| 59 | SRF Ltd | SRF | 72734 | **1.71×** | 540,180 | 315,648 | -7.1% | 52.84% | 134.058 |
-| 60 | Suzlon Energy Ltd | SUZLON | 43638 | **1.7×** | 81,127,480 | 47,604,513 | 0.7% | 17.06% | 256.257 |
-| 61 | Brainbees Solutions Ltd | FIRSTCRY | 8549 | **1.65×** | 3,957,003 | 2,402,122 | 3.6% | 15.68% | 67.738 |
-| 62 | Shree Cement Ltd | SHREECEM | 80604 | **1.59×** | 30,871 | 19,363 | -0.6% | 67.27% | 68.3301 |
-| 63 | Interglobe Aviation Ltd | INDIGO | 204934 | **1.55×** | 1,270,865 | 817,689 | -4.5% | 43.31% | 683.892 |
-| 64 | Oil India Ltd | OIL | 68968 | **1.54×** | 2,167,505 | 1,406,505 | -1.2% | 51.78% | 90.299 |
-| 65 | Power Finance Corporation Ltd | PFC | 101478 | **1.5×** | 8,709,342 | 5,791,604 | 0.1% | 59.59% | 265.92 |
+| 1 | Bosch Ltd | BOSCHLTD | 165473 | **76.66×** | 4,859,389 | 63,390 | -94.9% | 18.46% | 1436.08 |
+| 2 | Jubilant Ingrevia Ltd | JUBLINGREA | 9724 | **54.61×** | 14,187,672 | 259,808 | 15% | 15.18% | 939.339 |
+| 3 | Kirloskar Ferrous Industries Ltd | KIRLFER | 5439 | **46.01×** | 2,271,298 | 49,361 | -4.1% | 9.86% | 82.0284 |
+| 4 | JBM Auto Ltd | JBMA | 10072 | **31.93×** | 8,567,460 | 268,304 | 8.5% | 25.24% | 409.105 |
+| 5 | Gujarat Mineral Development Corporation Ltd | GMDCLTD | 13011 | **30.48×** | 18,115,408 | 594,243 | 0.5% | 33.9% | 855.581 |
+| 6 | MMTC Ltd | MMTC | 7407 | **28.03×** | 50,485,875 | 1,801,312 | 4.8% | 18.14% | 266.445 |
+| 7 | Westlife Foodworld Ltd | WESTLIFE | 8973 | **22.3×** | 2,890,004 | 129,622 | 5.1% | 49.3% | 165.414 |
+| 8 | Olectra Greentech Ltd | OLECTRA | 7900 | **21.48×** | 7,059,923 | 328,643 | 11.4% | 16.88% | 718.144 |
+| 9 | Cyient DLM Ltd | CYIENTDLM | 5084 | **12.05×** | 2,239,582 | 185,796 | -29.2% | 21.86% | 162.739 |
+| 10 | Clean Science & Technology Ltd | CLEAN | 6424 | **11.68×** | 2,026,706 | 173,564 | 1% | 55.73% | 129.34 |
+| 11 | Tega Industries Ltd | TEGA | 10880 | **10.3×** | 1,492,567 | 144,921 | 0.7% | 3.91% | 212.44 |
+| 12 | Tenneco Clean Air India Ltd | TENNIND | 20961 | **8.88×** | 9,516,217 | 1,071,812 | 12.8% | 19.51% | 483.625 |
+| 13 | Emami Ltd | EMAMILTD | 18852 | **8.31×** | 3,597,095 | 433,029 | 5.6% | 6.89% | 155.487 |
+| 14 | Lumax Industries Ltd | LUMAXIND | 5577 | **6.89×** | 48,353 | 7,017 | 9.4% | 21.23% | 29.0333 |
+| 15 | Vinati Organics Ltd | VINATIORGA | 11921 | **6.28×** | 196,420 | 31,266 | 9.6% | 44.56% | 23.5108 |
+| 16 | Adani Total Gas Ltd | ATGL | 48639 | **5.64×** | 2,039,936 | 361,984 | -2.1% | 38.05% | 102.139 |
+| 17 | Fine Organic Industries Ltd | FINEORG | 21211 | **5.17×** | 154,563 | 29,919 | 12.5% | 26.25% | 112.102 |
+| 18 | Aeroflex Industries Ltd | AEROFLEX | 6470 | **4.95×** | 6,213,718 | 1,256,404 | 0.6% | 32.58% | 329.132 |
+| 19 | Raghav Productivity Enhancers Ltd | RPEL | 9079 | **4.93×** | 502,941 | 102,050 | 13.6% | 48.25% | 100.046 |
+| 20 | Capri Global Capital Ltd | CGCL | 24134 | **4.79×** | 40,247,016 | 8,395,309 | 8.1% | 30.98% | 877.502 |
+| 21 | Yes Bank Ltd | YESBANK | 69128 | **4.48×** | 452,509,640 | 100,981,146 | 15.8% | 26.78% | 913.807 |
+| 22 | Inox Wind Ltd | INOXWIND | 8029 | **4.46×** | 62,609,339 | 14,046,877 | -0.1% | 41.31% | 330.88 |
+| 23 | JK Paper Ltd | JKPAPER | 6508 | **4.04×** | 908,552 | 225,082 | 2.3% | 44.81% | 33.0055 |
+| 24 | Lumax Auto Technologies Ltd | LUMAXTECH | 18745 | **3.72×** | 422,648 | 113,564 | 12.6% | 27.09% | 114.534 |
+| 25 | Indian Renewable Energy Development Agency Ltd | IREDA | 32003 | **3.7×** | 19,134,795 | 5,174,343 | 7.4% | 10.27% | 225.52 |
+| 26 | BASF India Ltd | BASF | 11726 | **3.44×** | 88,342 | 25,648 | -4.3% | 50.31% | 25.5446 |
+| 27 | Ambuja Cements Ltd | AMBUJACEM | 79688 | **3.24×** | 7,393,742 | 2,279,391 | 1.1% | 43.95% | 242.668 |
+| 28 | Dalmia Bharat Ltd | DALBHARAT | 25395 | **3.0×** | 697,203 | 232,684 | 3.3% | 9.62% | 93.667 |
+| 29 | Inventurus Knowledge Solutions Ltd | IKS | 24833 | **2.49×** | 442,104 | 177,556 | -2.4% | 10.94% | 65.2731 |
+| 30 | Aegis Vopak Terminals Ltd | AEGISVOPAK | 34752 | **2.49×** | 1,883,789 | 756,384 | 2.2% | 44.24% | 60.5159 |
+| 31 | Mahindra & Mahindra Financial Services Ltd | M&MFIN | 36910 | **2.43×** | 3,610,456 | 1,486,738 | 1.9% | 54.39% | 91.4446 |
+| 32 | Engineers India Ltd | ENGINERSIN | 18930 | **2.37×** | 9,158,902 | 3,859,998 | 4.7% | 31.98% | 309.365 |
+| 33 | Glaxosmithkline Pharmaceuticals Ltd | GLAXO | 48658 | **2.3×** | 219,865 | 95,788 | 5.2% | 27.77% | 63.224 |
+| 34 | United Spirits Ltd | UNITDSPR | 95247 | **2.26×** | 1,622,932 | 718,883 | -5.9% | 48.83% | 216.124 |
+| 35 | Rentomojo Ltd | RENTOMOJO | 6878 | **2.26×** | 1,628,827 | 720,234 | 13.9% | 31.84% | 104.782 |
+| 36 | Housing & Urban Development Corporation Ltd | HUDCO | 29552 | **2.24×** | 5,915,138 | 2,639,892 | 3.5% | 10.44% | 90.4169 |
+| 37 | Paisalo Digital Ltd | PAISALO | 6791 | **2.15×** | 16,259,256 | 7,549,026 | 1.8% | 26.19% | 118.442 |
+| 38 | Fractal Analytics Ltd | FRACTAL | 15047 | **2.12×** | 753,285 | 355,166 | 1.9% | 23.36% | 63.3291 |
+| 39 | Sagility Ltd | SAGILITY | 18496 | **2.04×** | 40,248,510 | 19,775,983 | -6.8% | 52.53% | 164.079 |
+| 40 | Religare Enterprises Ltd | RELIGARE | 8272 | **2.03×** | 1,342,599 | 661,279 | 4.5% | 56.33% | 31.3779 |
+| 41 | SJVN Ltd | SJVN | 22757 | **2.02×** | 46,051,933 | 22,753,131 | -7.4% | 28.6% | 302.947 |
+| 42 | Shivalik Bimetal Controls Ltd | SBCL | 6601 | **2.0×** | 566,577 | 282,666 | -63.7% | 45.73% | 27.2838 |
+| 43 | Moneyview Ltd | MONEYVIEW | 7208 | **1.98×** | 34,195,881 | 17,237,300 | -4.8% | 17.93% | 150.237 |
+| 44 | Astra Microwave Products Ltd | ASTRAMICRO | 18066 | **1.97×** | 957,516 | 487,085 | 2.6% | 45.2% | 177.899 |
+| 45 | Krishna Institute of Medical Sciences Ltd | KIMS | 32343 | **1.93×** | 503,430 | 261,093 | -2% | 90.49% | 37.9957 |
+| 46 | Gabriel India Ltd | GABRIEL | 29347 | **1.88×** | 462,189 | 245,508 | 2.2% | 33.67% | 67.765 |
+| 47 | Symbiotec Pharmalab Ltd | SYMBIOTEC | 11163 | **1.81×** | 768,955 | 424,931 | 3.9% | 32.35% | 137.045 |
+| 48 | Natco Pharma Ltd | NATCOPHARM | 16698 | **1.77×** | 1,223,950 | 690,505 | 2.8% | 43.67% | 106.988 |
+| 49 | Shalimar Paints Ltd | SHALPAINTS | 6102 | **1.75×** | 25,881,534 | 14,808,221 | 1.6% | 31.13% | 292.22 |
+| 50 | Aptus Value Housing Finance India Ltd | APTUS | 8002 | **1.72×** | 3,953,590 | 2,292,595 | 4.1% | 58.48% | 64.8103 |
+| 51 | Astral Ltd | ASTRAL | 30223 | **1.71×** | 674,496 | 393,825 | -3.5% | 43.05% | 76.7372 |
+| 52 | Shreeji Shipping Global Ltd | SHREEJISPG | 11764 | **1.7×** | 1,911,749 | 1,121,479 | -16.4% | 38.06% | 164.274 |
+| 53 | eClerx Services Ltd | ECLERX | 15516 | **1.68×** | 196,732 | 116,822 | -0.6% | 36.5% | 32.2479 |
+| 54 | Jubilant Foodworks Ltd | JUBLFOOD | 26549 | **1.65×** | 2,897,172 | 1,756,173 | -3.3% | 49.9% | 119.143 |
+| 55 | ACC Ltd | ACC | 19404 | **1.64×** | 315,978 | 192,631 | 2.4% | 33.55% | 33.2249 |
+| 56 | Interglobe Aviation Ltd | INDIGO | 207370 | **1.62×** | 1,349,633 | 831,077 | -3.2% | 52.97% | 723.648 |
+| 57 | Manorama Industries Ltd | MANORAMA | 9958 | **1.61×** | 171,377 | 106,182 | -5% | 48.32% | 28.182 |
+| 58 | Vedanta Oil and Gas Ltd | VOGL | 8994 | **1.6×** | 21,926,333 | 13,676,965 | -0.4% | 33.51% | 52.4107 |
+| 59 | Sudarshan Chemical Industries Ltd | SUDARSCHEM | 8971 | **1.54×** | 310,441 | 201,433 | -0.8% | 41.23% | 35.9499 |
+| 60 | Pricol Ltd | PRICOLLTD | 7019 | **1.51×** | 471,855 | 312,837 | -5.9% | 62.45% | 28.3387 |
+| 61 | Oil India Ltd | OIL | 69586 | **1.51×** | 2,079,491 | 1,376,139 | 2% | 50.4% | 86.8734 |
 
 ## Sources
 
 - [BOSCHLTD](https://www.screener.in/company/BOSCHLTD/consolidated/)
 - [JUBLINGREA](https://www.screener.in/company/JUBLINGREA/consolidated/)
+- [KIRLFER](https://www.screener.in/company/KIRLFER/consolidated/)
 - [JBMA](https://www.screener.in/company/JBMA/consolidated/)
 - [GMDCLTD](https://www.screener.in/company/GMDCLTD/consolidated/)
 - [MMTC](https://www.screener.in/company/MMTC/consolidated/)
-- [OLECTRA](https://www.screener.in/company/OLECTRA/consolidated/)
 - [WESTLIFE](https://www.screener.in/company/WESTLIFE/consolidated/)
-- [SCI](https://www.screener.in/company/SCI/consolidated/)
+- [OLECTRA](https://www.screener.in/company/OLECTRA/consolidated/)
+- [CYIENTDLM](https://www.screener.in/company/CYIENTDLM/consolidated/)
 - [CLEAN](https://www.screener.in/company/CLEAN/consolidated/)
-- [SJVN](https://www.screener.in/company/SJVN/consolidated/)
-- [LUMAXIND](https://www.screener.in/company/LUMAXIND/consolidated/)
+- [TEGA](https://www.screener.in/company/TEGA/consolidated/)
 - [TENNIND](https://www.screener.in/company/TENNIND/consolidated/)
-- [JSWHL](https://www.screener.in/company/JSWHL/consolidated/)
-- [ATGL](https://www.screener.in/company/ATGL/consolidated/)
-- [CGCL](https://www.screener.in/company/CGCL/consolidated/)
+- [EMAMILTD](https://www.screener.in/company/EMAMILTD/consolidated/)
+- [LUMAXIND](https://www.screener.in/company/LUMAXIND/consolidated/)
 - [VINATIORGA](https://www.screener.in/company/VINATIORGA/consolidated/)
-- [RPEL](https://www.screener.in/company/RPEL/consolidated/)
-- [AEROFLEX](https://www.screener.in/company/AEROFLEX/consolidated/)
+- [ATGL](https://www.screener.in/company/ATGL/consolidated/)
 - [FINEORG](https://www.screener.in/company/FINEORG/consolidated/)
-- [GODREJAGRO](https://www.screener.in/company/GODREJAGRO/consolidated/)
+- [AEROFLEX](https://www.screener.in/company/AEROFLEX/consolidated/)
+- [RPEL](https://www.screener.in/company/RPEL/consolidated/)
+- [CGCL](https://www.screener.in/company/CGCL/consolidated/)
 - [YESBANK](https://www.screener.in/company/YESBANK/consolidated/)
-- [JKPAPER](https://www.screener.in/company/JKPAPER/consolidated/)
 - [INOXWIND](https://www.screener.in/company/INOXWIND/consolidated/)
-- [WEWORK](https://www.screener.in/company/WEWORK/consolidated/)
-- [TONBO](https://www.screener.in/company/TONBO/consolidated/)
-- [BASF](https://www.screener.in/company/BASF/consolidated/)
-- [ENGINERSIN](https://www.screener.in/company/ENGINERSIN/consolidated/)
-- [AMAGI](https://www.screener.in/company/AMAGI/consolidated/)
-- [AEGISVOPAK](https://www.screener.in/company/AEGISVOPAK/consolidated/)
-- [ACC](https://www.screener.in/company/ACC/consolidated/)
-- [IREDA](https://www.screener.in/company/IREDA/consolidated/)
-- [IIFL](https://www.screener.in/company/IIFL/consolidated/)
-- [SMT](https://www.screener.in/company/SMT/consolidated/)
-- [SHALPAINTS](https://www.screener.in/company/SHALPAINTS/consolidated/)
-- [BELRISE](https://www.screener.in/company/BELRISE/consolidated/)
-- [WAAREEENER](https://www.screener.in/company/WAAREEENER/consolidated/)
-- [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
-- [ASTRAMICRO](https://www.screener.in/company/ASTRAMICRO/consolidated/)
+- [JKPAPER](https://www.screener.in/company/JKPAPER/consolidated/)
 - [LUMAXTECH](https://www.screener.in/company/LUMAXTECH/consolidated/)
-- [M&MFIN](https://www.screener.in/company/M&MFIN/consolidated/)
+- [IREDA](https://www.screener.in/company/IREDA/consolidated/)
+- [BASF](https://www.screener.in/company/BASF/consolidated/)
 - [AMBUJACEM](https://www.screener.in/company/AMBUJACEM/consolidated/)
+- [DALBHARAT](https://www.screener.in/company/DALBHARAT/consolidated/)
+- [IKS](https://www.screener.in/company/IKS/consolidated/)
+- [AEGISVOPAK](https://www.screener.in/company/AEGISVOPAK/consolidated/)
+- [M&MFIN](https://www.screener.in/company/M&MFIN/consolidated/)
+- [ENGINERSIN](https://www.screener.in/company/ENGINERSIN/consolidated/)
+- [GLAXO](https://www.screener.in/company/GLAXO/consolidated/)
 - [UNITDSPR](https://www.screener.in/company/UNITDSPR/consolidated/)
-- [VOGL](https://www.screener.in/company/VOGL/consolidated/)
-- [FIEMIND](https://www.screener.in/company/FIEMIND/consolidated/)
-- [SUDARSCHEM](https://www.screener.in/company/SUDARSCHEM/consolidated/)
 - [RENTOMOJO](https://www.screener.in/company/RENTOMOJO/consolidated/)
-- [TFCILTD](https://www.screener.in/company/TFCILTD/consolidated/)
-- [GABRIEL](https://www.screener.in/company/GABRIEL/consolidated/)
-- [SBCL](https://www.screener.in/company/SBCL/consolidated/)
-- [NATCOPHARM](https://www.screener.in/company/NATCOPHARM/consolidated/)
-- [SYMBIOTEC](https://www.screener.in/company/SYMBIOTEC/consolidated/)
+- [HUDCO](https://www.screener.in/company/HUDCO/consolidated/)
+- [PAISALO](https://www.screener.in/company/PAISALO/consolidated/)
+- [FRACTAL](https://www.screener.in/company/FRACTAL/consolidated/)
 - [SAGILITY](https://www.screener.in/company/SAGILITY/consolidated/)
-- [KMEW](https://www.screener.in/company/KMEW/consolidated/)
-- [ANANTRAJ](https://www.screener.in/company/ANANTRAJ/consolidated/)
 - [RELIGARE](https://www.screener.in/company/RELIGARE/consolidated/)
-- [RATEGAIN](https://www.screener.in/company/RATEGAIN/consolidated/)
+- [SJVN](https://www.screener.in/company/SJVN/consolidated/)
+- [SBCL](https://www.screener.in/company/SBCL/consolidated/)
+- [MONEYVIEW](https://www.screener.in/company/MONEYVIEW/consolidated/)
+- [ASTRAMICRO](https://www.screener.in/company/ASTRAMICRO/consolidated/)
+- [KIMS](https://www.screener.in/company/KIMS/consolidated/)
+- [GABRIEL](https://www.screener.in/company/GABRIEL/consolidated/)
+- [SYMBIOTEC](https://www.screener.in/company/SYMBIOTEC/consolidated/)
+- [NATCOPHARM](https://www.screener.in/company/NATCOPHARM/consolidated/)
+- [SHALPAINTS](https://www.screener.in/company/SHALPAINTS/consolidated/)
 - [APTUS](https://www.screener.in/company/APTUS/consolidated/)
 - [ASTRAL](https://www.screener.in/company/ASTRAL/consolidated/)
-- [SRF](https://www.screener.in/company/SRF/consolidated/)
-- [SUZLON](https://www.screener.in/company/SUZLON/consolidated/)
-- [FIRSTCRY](https://www.screener.in/company/FIRSTCRY/consolidated/)
-- [SHREECEM](https://www.screener.in/company/SHREECEM/consolidated/)
+- [SHREEJISPG](https://www.screener.in/company/SHREEJISPG/consolidated/)
+- [ECLERX](https://www.screener.in/company/ECLERX/consolidated/)
+- [JUBLFOOD](https://www.screener.in/company/JUBLFOOD/consolidated/)
+- [ACC](https://www.screener.in/company/ACC/consolidated/)
 - [INDIGO](https://www.screener.in/company/INDIGO/consolidated/)
+- [MANORAMA](https://www.screener.in/company/MANORAMA/consolidated/)
+- [VOGL](https://www.screener.in/company/VOGL/consolidated/)
+- [SUDARSCHEM](https://www.screener.in/company/SUDARSCHEM/consolidated/)
+- [PRICOLLTD](https://www.screener.in/company/PRICOLLTD/consolidated/)
 - [OIL](https://www.screener.in/company/OIL/consolidated/)
-- [PFC](https://www.screener.in/company/PFC/consolidated/)
 
 *Volume surge = mean(last 5d volume) ÷ mean(prior 20d volume), NSE EQ series. Liquidity floor: avg turnover ≥ Rs 20 cr/day. Not investment advice.*
