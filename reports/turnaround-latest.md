@@ -1,6 +1,6 @@
 # Turnaround Hunter — 52-Week-Low Recovery Scan
 
-**Date:** 2027-01-01 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
+**Date:** 2027-01-02 · **Universe:** small/mid-caps Rs 500–75000 cr · **Near-low cut:** ≤15% above 52w low · **Source:** screener.in
 
 > Analytical research, **NOT investment advice**. EBITDA ≈ screener's "Operating Profit"; "improving" and "sector turnaround" are heuristics from numbers + an editable overlay. Verify concalls/filings before acting.
 
@@ -341,7 +341,7 @@ Screened **500** names from `universe.txt`; **79** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/ANANTRAJ/consolidated/)
 
 ### UPL Ltd (UPL) — score 71.7
-- Price 473 · 52w low 463 / high 812 · **2.2% above low**
+- Price 473 · 52w low 463 / high 811 · **2.2% above low**
 - Operating profit (last quarters): 1396 → 1947 → 2236 → 3481 → 1367 → 2068
 - OPM % (last quarters): 15 → 16 → 18 → 19 → 13 → 17 · YoY Δ 1pp
 - EBITDA YoY 6.2% · QoQ 51.3% · recovery from 4q trough 1.51×
@@ -349,7 +349,7 @@ Screened **500** names from `universe.txt`; **79** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/UPL/consolidated/)
 
 ### Gravita India Ltd (GRAVITA) — score 69.1
-- Price 1351 · 52w low 1267 / high 1880 · **6.6% above low**
+- Price 1351 · 52w low 1267 / high 1870 · **6.6% above low**
 - Operating profit (last quarters): 101 → 102 → 120 → 113 → 110 → 134
 - OPM % (last quarters): 10 → 10 → 12 → 10 → 7 → 9 · YoY Δ -1pp
 - EBITDA YoY 31.4% · QoQ 21.8% · recovery from 4q trough 1.22×
@@ -381,7 +381,7 @@ Screened **500** names from `universe.txt`; **79** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/IRB/consolidated/)
 
 ### Railtel Corporation of India Ltd (RAILTEL) — score 67.5
-- Price 213 · 52w low 206 / high 381 · **3.4% above low**
+- Price 213 · 52w low 206 / high 378 · **3.4% above low**
 - Operating profit (last quarters): 67 → 100 → 74 → 98 → 74 → 115
 - OPM % (last quarters): 18 → 23 → 16 → 14 → 16 → 19 · YoY Δ -4pp
 - EBITDA YoY 15% · QoQ 55.4% · recovery from 4q trough 1.55×
@@ -549,7 +549,7 @@ Screened **500** names from `universe.txt`; **79** cleared the turnaround filter
 - [screener.in](https://www.screener.in/company/BBTC/consolidated/)
 
 ### Aditya Birla Lifestyle Brands Ltd (ABLBL) — score 60.3
-- Price 75.3 · 52w low 69.2 / high 127 · **8.8% above low**
+- Price 75.3 · 52w low 69.2 / high 126 · **8.8% above low**
 - Operating profit (last quarters): 263 → 317 → 412 → 352 → 308 → 360
 - OPM % (last quarters): 14 → 16 → 18 → 16 → 15 → 16 · YoY Δ 0pp
 - EBITDA YoY 13.6% · QoQ 16.9% · recovery from 4q trough 1.17×
